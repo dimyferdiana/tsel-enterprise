@@ -6,6 +6,7 @@ FleetSight adalah pilot aktif studi UX revamp website Enterprise dengan tujuan d
 
 ## Dokumen aktif
 1. [Assessment walkthrough — Homepage → FleetSight (14 screenshot, task per langkah)](fleetsight-assessment-walkthrough.md)
+   [Assessment walkthrough PDF — 14 langkah, 15 halaman](FleetSight_Assessment_Walkthrough.pdf)
 2. [Audit & findings FleetSight](fleetsight-audit.md)
 3. [Define & Ideation — JTBD, journey map, as-is, to-be dan form flow](fleetsight-define-ideation.md)
 4. [Rencana revamp lengkap (17 bagian)](fleetsight-revamp-plan.md)
