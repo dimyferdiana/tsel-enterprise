@@ -26,13 +26,13 @@ Halaman resmi menjelaskan pemantauan lokasi dan status kendaraan, analisis opera
 14. Validation dan impact — task success, waktu menemukan produk, pemahaman, form completion dan qualified leads per eligible session; guardrail kualitas lead, aksesibilitas, performa. Tanpa baseline, tidak mengklaim uplift. Tampilkan rencana riset dan prototype.
 
 ## Screenshot evidence yang dapat digunakan
-- Homepage desktop: telkomsel-enterprise-audit/evidence/D29-home-desktop-stable.jpg
-- Homepage mobile: telkomsel-enterprise-audit/evidence/M05-home-hero-mobile.jpg
+- Homepage desktop: archive/intank/telkomsel-enterprise-audit/evidence/D29-home-desktop-stable.jpg
+- Homepage mobile: archive/intank/telkomsel-enterprise-audit/evidence/M05-home-hero-mobile.jpg
 - Perbandingan pencarian historis INTANK: M32-mobile-exact-search-recent.jpg dan M33-mobile-need-search-results.jpg.
 - Discovery historis: D34-challenge-fuel-group.jpg, D35-challenge-industrial-group.jpg, D43-desktop-two-results-stable.jpg.
 - Konsultasi historis INTANK: D10-intank-hero.jpg, D15-intank-form-fields.jpg, D19-general-consultation-form.jpg.
 - Accessibility homepage: D36-home-keyboard-focus.jpg; mobile navigation M07-mobile-menu.jpg.
-Semua file bernama pendek di atas berada di telkomsel-enterprise-audit/evidence/. Tambahkan screenshot FleetSight baru setelah audit, lengkap dengan viewport, tanggal, langkah, temuan dan batasnya.
+Semua file bernama pendek di atas berada di archive/intank/telkomsel-enterprise-audit/evidence/. Tambahkan screenshot FleetSight baru setelah audit, lengkap dengan viewport, tanggal, langkah, temuan dan batasnya.
 
 ## Audit lanjutan FleetSight
 - [ ] Desktop dan mobile: direct entry dan jalur discovery menggunakan kebutuhan operasional armada; uji query aktual dan catat hasil.
