@@ -11,7 +11,7 @@
   --display:Arial,sans-serif;
   --mono:'Cascadia Mono',Consolas,monospace;
   --image:url('assets/industry.jpg');
-  --scene-image:url('assets/tank.jpg');
+  --scene-image:url('assets/industry.jpg');
   --hero-fg:#fff;
 }
 
@@ -424,7 +424,7 @@ section {
 }
 
 body[data-page=intank] {
-  --image:url('assets/tank.jpg');
+  --image:url('assets/industry.jpg');
 }
 
 body[data-page=intank] .hero-image {
@@ -602,7 +602,7 @@ body[data-page=intank] .hero-image::after {
   isolation:isolate;
   border:1px solid #56615b;
   color:white;
-  --scene-img:url('assets/tank.jpg');
+  --scene-img:url('assets/industry.jpg');
 }
 
 .scene-picture {
@@ -920,7 +920,7 @@ body[data-page=home] .scene-panel[data-scene='2'] .scene-picture {
 }
 
 body[data-page=intank] .scene-panel[data-scene='1'] {
-  --scene-img:url('assets/tank.jpg');
+  --scene-img:url('assets/industry.jpg');
 }
 
 .scene-progress {
@@ -1542,7 +1542,7 @@ body[data-theme=editorial] .hero-image {
 }
 
 body[data-theme=editorial][data-page=intank] .hero-image {
-  background-image:url('assets/tank.jpg');
+  background-image:url('assets/industry.jpg');
   background-size:cover;
   background-position:center;
 }
