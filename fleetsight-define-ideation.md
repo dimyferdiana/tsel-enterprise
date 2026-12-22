@@ -59,7 +59,7 @@ P0 berarti perlu terwakili dalam prototype. Urutan fokus desain adalah discovery
 | H09 | Finder semua filter menampilkan 63 produk; search tanpa keyword menampilkan 5 | [Audit H09](fleetsight-audit.md#h09--cakupan-produk-yang-ditampilkan-berbeda-antara-finder-dan-pencarian-kosong) | P0 | Jelaskan cakupan hasil dan akses katalog lengkap |
 | H10 | CTA SME/Enterprise menuju halaman dengan kategori produk yang berbeda dari filter finder | [Audit H10](fleetsight-audit.md#h10--cta-segmen-mengarahkan-pengunjung-ke-pola-katalog-yang-berbeda) | P0 | Jaga konteks segmen, industri dan kebutuhan melalui pola katalog konsisten |
 | F07 | Angka tanpa atribusi terlihat di panel | 07 | P0 | Evidence verified, sumber dan konteks |
-| F01/F02/F03 | Form kontekstual; enam field wajib; ukuran armada mulai 20 | 11–12, audit awal | P0 | Pertahankan konteks, uji minimum, validasi eligibility |
+| F01/F02/F03 | Form kontekstual; enam field wajib; pilihan ukuran armada opsional dimulai dari 20 | 11–12, audit awal | P0 | Pertahankan konteks, uji minimum, validasi eligibility |
 | H06 | CTA global menuju form umum tanpa konteks FleetSight yang terlihat | [Audit H06](fleetsight-audit.md) | P0 | Pertahankan konteks yang dapat diedit |
 | H03/F06 | Widget dan layer cookie/modal dapat bersaing secara visual | 05, 08–14, audit awal | P1 | Safe area dan hide/collapse widget saat modal |
 | F04/F05/H04 | Ikon tab generik, sebagian nav mobile tidak terlihat; active state perlu dicek | 10, 13 | P1 | Label deskriptif, visible affordance, sinkronisasi anchor |

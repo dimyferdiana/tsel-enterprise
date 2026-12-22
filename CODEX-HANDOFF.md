@@ -43,6 +43,7 @@ Repository private memerlukan autentikasi GitHub yang memiliki akses. Jangan ove
 - 14 screenshot untuk walkthrough awal tersedia di repo. Audit lanjutan search, mobile discovery dan CTA global memiliki catatan teks tetapi belum screenshot khusus.
 - Eksplorasi HTML v2 menggunakan identifier FleetSight. Sintaks JavaScript telah diperiksa; interaksi dan responsivitas masih perlu diuji di browser.
 - Project Framer **FleetSight — Discovery & Consultation Prototype** sudah dibuat di workspace Dimy, terpisah dari repo. Prototype awal menggunakan satu React code component: pilihan kebutuhan → rekomendasi → form simulasi → konfirmasi. Konten selain judul diubah melalui kode; interaksi belum diuji menyeluruh. Tidak ada pengiriman lead atau integrasi CRM. **Source Framer tidak otomatis tersimpan di GitHub**; untuk melanjutkan akses project melalui Framer MCP atau export dengan cara yang didukung.
+- Halaman terpisah **Visual Exploration** ditambahkan ke project Framer yang sama, dengan pemilih tiga konsep dan dua halaman dalam React code component. Prototype awal tetap tersedia di Home. Screenshot default A pada desktop dan phone telah diperiksa; konsep B/C dan seluruh interaksi masih memerlukan pemeriksaan di preview. Rekomendasi, pencarian dan form bersifat simulasi. Source Framer dan file eksplorasi HTML v3 di repo adalah implementasi terpisah.
 - PPTX sebelumnya belum disesuaikan dengan audit terbaru; gunakan draft Markdown sebagai referensi.
 
 ## Langkah berikutnya
