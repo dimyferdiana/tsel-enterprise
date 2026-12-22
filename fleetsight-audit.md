@@ -106,13 +106,19 @@ Hero menjelaskan pengelolaan armada dengan data real-time dan menyediakan CTA pr
 
 ### H05 — Pencarian kebutuhan vs nama produk
 
+**Screenshot tambahan, 22 Desember 2026:** [hasil “pantau armada”](fleetsight-evidence/H05-search-pantau-armada.png) dan [hasil “fleetSight”](fleetsight-evidence/H05-search-fleetsight.png). Pengujian ulang desktop menunjukkan 0 produk untuk query pertama dan 1 produk untuk query kedua. Screenshot menangkap hasil pada sesi tersebut.
+
 Pada homepage desktop, tab Cari menampilkan FleetSight sebagai rekomendasi/populer dalam sesi yang diamati. Pencarian **“pantau armada”** menampilkan 0 produk dan 1 berita; pada hasil kosong situs menyarankan keyword fleetSight. Mengklik saran **“fleetSight”** menghasilkan 1 produk, FleetSight. Ini berlaku untuk dua query yang diuji pada sesi tersebut, bukan seluruh sinonim. **Hipotesis:** visitor yang belum tahu nama produk mungkin tidak menemukan solusi melalui kata-katanya sendiri. **Usulan:** uji synonym mapping, guided discovery dan fallback yang menyarankan solusi terkait.
 
 ### H06 — CTA global dan konteks produk
 
+**Screenshot tambahan, 22 Desember 2026:** [modal FleetSight](fleetsight-evidence/H06-form-fleetsight.png), [identitas pada form umum](fleetsight-evidence/H06-form-umum-identitas.png), dan [pilihan produk pada form umum](fleetsight-evidence/H06-form-umum-produk.png). Tidak ada data yang diisi atau dikirim.
+
 Dari halaman FleetSight desktop, klik CTA global/header “Konsultasi Sekarang” menuju form umum /enterprise/form/konsultasi-sekarang. Field pilihan produk masih pada placeholder dan menampilkan kategori seperti Internet of Things; konteks FleetSight tidak terlihat dipilih. Form memiliki delapan field bertanda wajib, termasuk kategori produk dan pertanyaan. CTA produk yang diperiksa sebelumnya membuka modal FleetSight. **Batas:** routing backend belum diverifikasi. **Usulan:** bawa konteks yang dapat diedit ke setiap jalur dan konfirmasi kebutuhan data dengan sales.
 
 ### H07 — Filter mobile berhasil menemukan FleetSight
+
+**Screenshot tambahan, 22 Desember 2026:** [hasil filter mobile 390 × 844](fleetsight-evidence/H07-mobile-filter-hasil.png) menampilkan pilihan industri, semua skala, kebutuhan, jumlah hasil dan kartu FleetSight pertama.
 
 Pada 390 × 844, buka “Temukan solusi tepat bisnis Anda”, pilih Transportasi dan Logistik dan Efisiensi & Produktivitas Aset, biarkan skala default lalu tekan Pilih. Hasil menunjukkan empat produk dengan FleetSight pertama; klik FleetSight membuka halaman produk. Skenario ini berhasil, meski kemudahan pengguna belum diukur. **Usulan:** pertahankan akses langsung dan uji apakah kategori/hasil mudah dipahami.
 

@@ -36,6 +36,8 @@ Repository private memerlukan autentikasi GitHub yang memiliki akses. Jangan ove
 [FigJam asli](https://www.figma.com/board/m901fcFe5BaUWEpIdsivd9/Telkomsel-Enterprise) memiliki enam section define yang diperbarui dan visual homepage audit. Salinan di GitHub tidak tersinkron otomatis dengan perubahan berikutnya.
 
 ## Status aktual
+- Evidence tambahan H05–H07 direkam pada 22 Desember 2026 dan disimpan di `fleetsight-evidence/`. Perbandingan pencarian, form umum dan form FleetSight serta hasil filter mobile ditautkan di [audit](fleetsight-audit.md).
+- Deck pembuka 12 slide tersedia di [PPTX lokal](fleetsight-case-study-opening.pptx) dan sebagai presentasi Spaces yang dapat diedit. File PPTX dibuat ulang dari konten dan tata letak Spaces karena unduhan langsung terkendala akses.
 - Filter logistik + efisiensi aset mengembalikan 4 produk dengan FleetSight pertama pada sesi audit desktop/mobile. Query desktop “pantau armada” menghasilkan 0 produk; saran “fleetSight” menghasilkan 1 produk. Hasil dapat berubah; ini bukan bukti masalah semua pencarian.
 - CTA produk membuka form FleetSight dengan enam field wajib; opsi jumlah armada mulai 20. CTA global membuka form umum tanpa FleetSight terlihat dipilih. Tidak ada submit; routing CRM dan kelayakan <20 kendaraan belum diketahui.
 - 14 screenshot untuk walkthrough awal tersedia di repo. Audit lanjutan search, mobile discovery dan CTA global memiliki catatan teks tetapi belum screenshot khusus.
