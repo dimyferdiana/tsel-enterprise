@@ -84,9 +84,9 @@ Hero menjelaskan pengelolaan armada dengan data real-time dan menyediakan CTA pr
 
 | Prioritas | Finding | Fokus |
 | --- | --- | --- |
-| P0 | H01, H02 | Discovery, rekomendasi |
+| P0 | H01, H02, H05, H08–H10 | Discovery, kejelasan mode pencarian, cakupan hasil dan kesinambungan katalog |
 | P0 | F07 | Kredibilitas dan evaluasi |
-| P0 | F01, F02, F03 | Konteks, minimum field dan eligibility |
+| P0 | F01, F02, F03, H06 | Konteks, minimum field dan eligibility |
 | P1 | F04, F05, F06, H03, H04 | Navigasi, aksesibilitas, layering |
 
 ## Pekerjaan lanjutan
@@ -94,7 +94,8 @@ Hero menjelaskan pengelolaan armada dengan data real-time dan menyediakan CTA pr
 - [x] Dokumentasikan manfaat, fitur, FAQ dan modal CTA bawah.
 - [x] Periksa hero dan modal mobile tanpa submit.
 - [x] Uji satu query kebutuhan, satu saran nama produk, dan jalur filter mobile (H05/H07).
-- [ ] Uji lebih banyak query, pembanding FleetSense dan jalur katalog.
+- [x] Bandingkan hasil default finder dan search, serta katalog tujuan CTA SME/Enterprise (H09/H10).
+- [ ] Uji lebih banyak query, pembanding FleetSense, dan eksplorasi lebih lanjut di katalog segmen.
 - [x] Bandingkan CTA header/global dan CTA produk serta field form umum (H06); routing backend belum diverifikasi.
 - [ ] Uji validation/error, fokus, keyboard, screen reader, touch target, widget dan performance.
 - [ ] Verifikasi sumber angka, eligibility <20 kendaraan dan field minimum dengan stakeholder.
@@ -102,7 +103,7 @@ Hero menjelaskan pengelolaan armada dengan data real-time dan menyediakan CTA pr
 
 ## Audit lanjutan discovery dan konsultasi — 22 Desember 2026
 
-**Metode:** walkthrough heuristik satu evaluator pada Chrome; desktop dan emulasi mobile 390 × 844. Tidak ada data pribadi yang diisi, CAPTCHA atau form dikirim. Observasi dicatat dari struktur halaman dan interaksi; screenshot khusus untuk audit lanjutan ini belum diambil.
+**Metode:** walkthrough heuristik satu evaluator pada Chrome (desktop dan emulasi mobile 390 × 844). Tidak ada data pribadi yang diisi, CAPTCHA atau form dikirim. Observasi dicatat dari struktur halaman dan interaksi, dengan screenshot tambahan pada H05–H07.
 
 ### H05 — Pencarian kebutuhan vs nama produk
 
@@ -123,3 +124,37 @@ Dari halaman FleetSight desktop, klik CTA global/header “Konsultasi Sekarang�
 Pada 390 × 844, buka “Temukan solusi tepat bisnis Anda”, pilih Transportasi dan Logistik dan Efisiensi & Produktivitas Aset, biarkan skala default lalu tekan Pilih. Hasil menunjukkan empat produk dengan FleetSight pertama; klik FleetSight membuka halaman produk. Skenario ini berhasil, meski kemudahan pengguna belum diukur. **Usulan:** pertahankan akses langsung dan uji apakah kategori/hasil mudah dipahami.
 
 **Masih terbuka:** pengujian error form, keyboard/screen reader, perangkat fisik, performance, lebih banyak query dan konfirmasi eligibility/klaim dengan stakeholder.
+
+## Audit tambahan homepage dan katalog — 23 Desember 2026
+
+Pengamatan pengguna ditindaklanjuti dengan pemeriksaan ulang desktop pada situs publik. Temuan H08–H10 memperinci Finding 02 — Product Discoverability. Evidence tambahan tersimpan dalam folder `fleetsight-evidence/` dan dapat dirujuk berdasarkan ID temuan; PDF walkthrough 01–14 mendokumentasikan sesi awal tanggal 22 Desember.
+
+### H08 — Tab finder dan pencarian menyerupai field dan tombol aksi
+
+**Observasi:** Pada homepage, “Temukan Solusi” berbentuk bidang putih di sebelah “Cari” berwarna merah dengan ikon pencarian. Struktur aksesibilitas mengidentifikasi keduanya sebagai tab dalam tablist, dengan state terpilih/aktif. Pengguna pelapor menafsirkan “Temukan Solusi” sebagai field input dan “Cari” sebagai tombol submit. Saat tab Cari dibuka, input pencarian muncul sebagai mode tersendiri. Ini memperjelas temuan affordance yang sebelumnya tercatat secara umum di [audit layout homepage](homepage-layout-audit.md#tab-finder--search).
+
+**Dampak potensial:** Pengunjung pertama mungkin salah memahami tindakan yang tersedia dan tidak menemukan mode pencarian atau finder yang sesuai. Perlu diuji pada calon pengguna.
+
+**Peluang desain (P0):** Jadikan pencarian bahasa natural terlihat jelas dan tawarkan eksplorasi industri sebagai jalur yang dapat dikenali. Jika pola tab dipertahankan, gunakan label mode yang berbeda, indikator aktif yang konsisten serta akses keyboard.
+
+**Evidence:** [Tampilan tab finder dan Cari](fleetsight-evidence/H08-home-finder-tabs.png). Sumber: [homepage Enterprise](https://www.telkomsel.com/enterprise).
+
+### H09 — Cakupan produk yang ditampilkan berbeda antara finder dan pencarian kosong
+
+**Observasi:** Saat mengaktifkan finder dengan Semua Industri, Semua Skala dan Semua Kebutuhan, hasil menampilkan **63 produk**. Saat membuka `/enterprise/search` tanpa parameter atau kata kunci, halaman menampilkan **5 produk**; pada pemeriksaan ulang, kartu produk terlihat. Keduanya diamati pada sesi desktop yang sama. Temuan menunjukkan perbedaan jumlah yang ditampilkan pada dua jalur tanpa kriteria spesifik. Tujuan hasil default, cakupan indeks dan aturan pemilihan produk belum diketahui.
+
+**Dampak potensial:** Pengunjung yang mengharapkan akses ke seluruh portofolio dapat memperoleh gambaran cakupan yang berbeda tergantung jalur masuk dan mungkin melewatkan solusi relevan.
+
+**Peluang desain (P0):** Sediakan akses yang jelas ke katalog lengkap, bedakan hasil default/rekomendasi dengan hasil pencarian sesuai intent, tampilkan jumlah dan cakupan hasil yang bermakna, serta validasi aturan data bersama product owner.
+
+**Evidence:** [Finder semua filter — 63 produk](fleetsight-evidence/H09-all-filters-63.png) dan [pencarian kosong — 5 produk](fleetsight-evidence/H09-empty-search-5.png). Sumber: [homepage](https://www.telkomsel.com/enterprise) dan [halaman pencarian](https://www.telkomsel.com/enterprise/search).
+
+### H10 — CTA segmen mengarahkan pengunjung ke pola katalog yang berbeda
+
+**Observasi:** Pilihan Enterprise pada section Solusi Bisnis menampilkan CTA “Solusi Enterprise Lainnya” ke `/enterprise/enterprise-landing-page`. Pilihan SME menampilkan CTA “Solusi SME Lainnya” ke `/enterprise/small-medium-enterprise`. Kedua halaman tujuan menyediakan manfaat segmen, customer stories, pilihan kategori produk dan kartu produk. Di section katalog yang diperiksa, pola navigasi menggunakan kategori produk (misalnya Connectivity dan Internet of Things), sedangkan finder homepage menggunakan industri, skala dan kebutuhan. Filter tersebut tidak terlihat pada section katalog tujuan. Kedua CTA berfungsi dan halaman segmen memberi konteks yang berguna.
+
+**Dampak potensial:** Setelah memilih segmen, pengunjung dapat perlu menyesuaikan cara eksplorasinya ke kategori produk. Kesinambungan konteks industri dan kebutuhan belum jelas, terutama bagi pengunjung yang belum mengenal portofolio.
+
+**Peluang desain (P0):** Pertahankan ringkasan yang relevan untuk segmen, lalu beri akses ke katalog konsisten dengan konteks SME/Enterprise yang terlihat dan dapat diubah. Sediakan filter industri dan kebutuhan pada jalur yang relevan. Validasi apakah halaman segmen memang memiliki tujuan bisnis khusus.
+
+**Evidence:** [CTA Enterprise](fleetsight-evidence/H10-home-enterprise-cta.png), [katalog Enterprise](fleetsight-evidence/H10-enterprise-destination.png), [CTA SME](fleetsight-evidence/H10-home-sme-cta.png), dan [katalog SME](fleetsight-evidence/H10-sme-destination.png). Sumber: [Enterprise landing page](https://www.telkomsel.com/enterprise/enterprise-landing-page) dan [SME landing page](https://www.telkomsel.com/enterprise/small-medium-enterprise).

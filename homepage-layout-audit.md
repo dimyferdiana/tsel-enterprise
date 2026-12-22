@@ -98,6 +98,8 @@ Tab finder & search
 
 SUDAH BAIK Dua jalur eksplorasi: filter atau kata kunci. PERLU DITINGKATKAN Jelaskan perbedaan fungsi dan pastikan state aktif mudah dikenali.
 
+**Pemeriksaan lanjutan 23 Desember 2026 (H08):** struktur aksesibilitas menunjukkan tablist, namun bidang putih “Temukan Solusi” dan bidang merah “Cari” menyerupai pasangan input dan tombol aksi menurut pengamatan pengguna pelapor. [Screenshot](fleetsight-evidence/H08-home-finder-tabs.png). Perjelas mode pencarian dan eksplorasi industri.
+
 ### Filter industri / skala / kebutuhan
 
 Filter industri / skala / kebutuhan
@@ -115,6 +117,8 @@ SUDAH BAIK Filter logistik + efisiensi aset menghasilkan 4 produk, FleetSight pe
 Pencarian
 
 SUDAH BAIK FleetSight muncul sebagai saran dan hasil pencarian nama pada pengujian sebelumnya. PERLU DITINGKATKAN Query ‘pantau armada’ menghasilkan 0 produk pada sesi itu; uji sinonim dan fallback yang relevan.
+
+**Pemeriksaan lanjutan 23 Desember 2026 (H09):** finder dengan semua pilihan default menampilkan [63 produk](fleetsight-evidence/H09-all-filters-63.png), sementara halaman search tanpa kata kunci menampilkan [5 produk](fleetsight-evidence/H09-empty-search-5.png). Perlu kejelasan cakupan hasil dan akses katalog lengkap. Aturan default dan indeks produk membutuhkan validasi dengan pemilik produk.
 
 ## 04 · Solusi bisnis per segmen
 
@@ -141,6 +145,8 @@ SUDAH BAIK Membantu mengelompokkan konten menurut segmen bisnis. PERLU DITINGKAT
 Deskripsi & CTA segmen
 
 SUDAH BAIK Deskripsi ringkas dan akses ke solusi segmen tersedia. PERLU DITINGKATKAN Perjelas perbedaan konten SME dan Enterprise serta tujuan tombol ‘solusi lainnya’.
+
+**Pemeriksaan lanjutan 23 Desember 2026 (H10):** CTA [Enterprise](fleetsight-evidence/H10-home-enterprise-cta.png) menuju [halaman katalog Enterprise](fleetsight-evidence/H10-enterprise-destination.png), dan CTA [SME](fleetsight-evidence/H10-home-sme-cta.png) menuju [halaman katalog SME](fleetsight-evidence/H10-sme-destination.png). Pada section katalog tujuan, pengunjung menavigasi kategori produk, sementara finder homepage memakai industri, skala dan kebutuhan. Ringkasan segmen berguna. Peluang perbaikan ada pada kesinambungan konteks dan akses ke katalog yang konsisten. Lihat [audit FleetSight](fleetsight-audit.md) untuk detail H08–H10.
 
 ### Kartu produk
 

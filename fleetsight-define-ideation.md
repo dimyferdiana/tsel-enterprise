@@ -1,6 +1,6 @@
 # Define & Ideation — FleetSight
 
-Status: 22 Desember 2026; evidence aktual tersedia di [walkthrough 01–14](fleetsight-assessment-walkthrough.md) dan [audit](fleetsight-audit.md). Persona, dampak, dan prioritas merupakan hipotesis desain; belum ada interview atau data funnel.
+Status: 23 Desember 2026. Evidence aktual tersedia di [walkthrough 01–14](fleetsight-assessment-walkthrough.md) dan [audit](fleetsight-audit.md), termasuk screenshot tambahan H05–H10. Persona, dampak, dan prioritas merupakan hipotesis desain. Belum ada interview atau data funnel.
 
 ## Tujuan dan pengguna
 
@@ -29,13 +29,19 @@ flowchart TD
  G --> H["Modal spesifik FleetSight"]
  H --> I["Consent, CAPTCHA, Kirim"]
  I -. belum diuji .-> J["Konfirmasi dan follow-up"]
- K["Search / katalog / CTA umum"] -. perlu audit .-> L["Jalur alternatif"]
+ A --> K["Cari"]
+ K --> L["Search tanpa kata kunci: 5 produk"]
+ K --> M["Query pantau armada: 0 produk"]
+ A --> N["Finder semua filter: 63 produk"]
+ A --> O["CTA SME / Enterprise"]
+ O --> P["Halaman segmen: kategori produk"]
+ D --> Q["CTA global: form umum"]
 ```
 
 | Tahap | Tindakan/tujuan | Evidence | Potensi friksi | Peluang |
 | --- | --- | --- | --- | --- |
 | Awareness | Buka Enterprise, cari solusi | 01 | Kampanye dan finder bersaing | Entry kebutuhan yang mudah ditemukan |
-| Discovery | Filter industri dan kebutuhan | 02–05 | Label terpotong, perlu memahami kategori; empat hasil | Guided discovery dan alasan rekomendasi |
+| Discovery | Finder, search atau katalog segmen | 02–05, audit H05, H08–H10 | Label terpotong, mode pencarian ambigu, cakupan hasil dan pola katalog berbeda | Eksplorasi industri, pencarian natural, alasan rekomendasi dan katalog konsisten |
 | Evaluation | Baca hero, outcome, benefit, diagram, FAQ | 06–10 | Konteks angka, active state; navigasi mobile | Storytelling dengan bukti dan akses section |
 | Consultation | Buka CTA spesifik, review form | 11–14 | Enam field wajib, pilihan armada, overlay | Form kontekstual, progressive enrichment |
 | Follow-up | Menunggu tanggapan sales | Belum diuji | SLA dan routing belum diketahui | Konfirmasi yang jelas; validasi bersama sales |
@@ -46,8 +52,13 @@ flowchart TD
 | --- | --- | --- | --- | --- |
 | H01 | Rute finder berhasil tetapi istilah kategori umum dan label pilihan terpotong | 02–05 | P0 | Jelaskan pilihan dan alasan rekomendasi |
 | H02 | Empat solusi ditampilkan; relevansi perlu dinilai visitor | 05 | P0 | Deskripsi outcome, alasan, compare/ubah filter |
+| H05 | Query kebutuhan menghasilkan 0 produk; nama FleetSight menghasilkan 1 pada sesi uji | [Audit H05](fleetsight-audit.md) | P0 | Bahasa natural, sinonim, fallback relevan |
+| H08 | Tab Temukan Solusi dan Cari menyerupai field dan tombol aksi | [Audit H08](fleetsight-audit.md#h08--tab-finder-dan-pencarian-menyerupai-field-dan-tombol-aksi) | P0 | Perjelas dua jalur discovery dan state aktif |
+| H09 | Finder semua filter menampilkan 63 produk; search tanpa keyword menampilkan 5 | [Audit H09](fleetsight-audit.md#h09--cakupan-produk-yang-ditampilkan-berbeda-antara-finder-dan-pencarian-kosong) | P0 | Jelaskan cakupan hasil dan akses katalog lengkap |
+| H10 | CTA SME/Enterprise menuju halaman dengan kategori produk yang berbeda dari filter finder | [Audit H10](fleetsight-audit.md#h10--cta-segmen-mengarahkan-pengunjung-ke-pola-katalog-yang-berbeda) | P0 | Jaga konteks segmen, industri dan kebutuhan melalui pola katalog konsisten |
 | F07 | Angka tanpa atribusi terlihat di panel | 07 | P0 | Evidence verified, sumber dan konteks |
 | F01/F02/F03 | Form kontekstual; enam field wajib; ukuran armada mulai 20 | 11–12, audit awal | P0 | Pertahankan konteks, uji minimum, validasi eligibility |
+| H06 | CTA global menuju form umum tanpa konteks FleetSight yang terlihat | [Audit H06](fleetsight-audit.md) | P0 | Pertahankan konteks yang dapat diedit |
 | H03/F06 | Widget dan layer cookie/modal dapat bersaing secara visual | 05, 08–14, audit awal | P1 | Safe area dan hide/collapse widget saat modal |
 | F04/F05/H04 | Ikon tab generik, sebagian nav mobile tidak terlihat; active state perlu dicek | 10, 13 | P1 | Label deskriptif, visible affordance, sinkronisasi anchor |
 
