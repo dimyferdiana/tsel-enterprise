@@ -14,6 +14,8 @@ FleetSight adalah pilot aktif studi UX revamp website Enterprise dengan tujuan d
 8. [AI-assisted design & Framer workflow](fleetsight-ai-assisted-framer-workflow.md)
 
 ## Status
+Pendekatan yang dipilih: Framer + MCP untuk prototype, dengan validasi awal sebelum refinement visual/motion. Detail dan batas paket Free ada di [workflow Framer](fleetsight-ai-assisted-framer-workflow.md).
+
 Walkthrough desktop homepage → FleetSight → modal konsultasi, serta pengecekan hero/form mobile, selesai pada 22 Desember 2026. Tidak ada submission, data analytics maupun interview. Search, CTA global, mobile homepage discovery, validation states, aksesibilitas menyeluruh dan performance masih terjadwal. Prototype aktif konseptual dan belum terhubung ke layanan Telkomsel.
 
 ## Archive
