@@ -85,6 +85,7 @@ Hero menjelaskan pengelolaan armada dengan data real-time dan menyediakan CTA pr
 | Prioritas | Finding | Fokus |
 | --- | --- | --- |
 | P0 | H01, H02, H05, H08–H10 | Discovery, kejelasan mode pencarian, cakupan hasil dan kesinambungan katalog |
+| P0 | H11 | Keterbacaan item dan orientasi produk pada mega menu homepage |
 | P0 | F07 | Kredibilitas dan evaluasi |
 | P0 | F01, F02, F03, H06 | Konteks, minimum field dan eligibility |
 | P1 | F04, F05, F06, H03, H04 | Navigasi, aksesibilitas, layering |
@@ -158,3 +159,17 @@ Pengamatan pengguna ditindaklanjuti dengan pemeriksaan ulang desktop pada situs 
 **Peluang desain (P0):** Pertahankan ringkasan yang relevan untuk segmen, lalu beri akses ke katalog konsisten dengan konteks SME/Enterprise yang terlihat dan dapat diubah. Sediakan filter industri dan kebutuhan pada jalur yang relevan. Validasi apakah halaman segmen memang memiliki tujuan bisnis khusus.
 
 **Evidence:** [CTA Enterprise](fleetsight-evidence/H10-home-enterprise-cta.png), [katalog Enterprise](fleetsight-evidence/H10-enterprise-destination.png), [CTA SME](fleetsight-evidence/H10-home-sme-cta.png), dan [katalog SME](fleetsight-evidence/H10-sme-destination.png). Sumber: [Enterprise landing page](https://www.telkomsel.com/enterprise/enterprise-landing-page) dan [SME landing page](https://www.telkomsel.com/enterprise/small-medium-enterprise).
+
+## H11 — Mega menu membantu eksplorasi, tetapi teks produk terpotong
+
+**Metode:** pemeriksaan desktop atas menu Solusi Bisnis pada 23 Desember 2026, ditambah screenshot dan interpretasi dari pengguna pelapor. Pengujian pengguna, keyboard dan mobile khusus menu belum dilakukan.
+
+**Yang sudah baik:** menu terbuka saat pointer berada di Solusi Bisnis dan menyediakan tiga jalur, yaitu Kategori Solusi, Sektor Bisnis dan Tantangan Bisnis. Pada Sektor Bisnis → Transportasi dan Logistik, FleetSight tercantum dalam daftar produk. Ini adalah jalur discovery yang sudah ada dan tidak memerlukan pengunjung mengisi tiga filter.
+
+**Temuan:** deskripsi produk pada panel IoT terpotong. Pada screenshot pengguna dengan viewport 1157 × 901, sebagian nama produk juga terpotong. Pada viewport desktop pemeriksaan ulang yang lebih lebar, beberapa nama produk terlihat lengkap, namun deskripsi tetap terpotong. Pada sektor Transportasi dan Logistik, daftar produk panjang dan FleetSight tercantum di bagian bawah daftar yang diperiksa. Relevansi dan kemudahan menemukannya perlu diuji, bukan disimpulkan dari urutan saja.
+
+**Potensi friksi:** judul dan deskripsi yang tidak lengkap membuat produk lebih sulit dibedakan. Sektor yang memiliki banyak produk dapat membutuhkan lebih banyak pemindaian.
+
+**Arah perbaikan P0:** pertahankan tiga jalur navigasi yang sudah tersedia. Perbaiki ruang dan wrapping judul, ringkas deskripsi agar tetap bermakna, tampilkan tautan produk yang jelas dan uji akses klik, keyboard dan mobile. Beri akses ke daftar lengkap bila ruang menu terbatas. Skala bisnis dan kebutuhan dapat menjadi filter lanjutan yang opsional ketika relevan.
+
+**Evidence:** [Mega menu IoT pada desktop](fleetsight-evidence/H11-mega-menu-iot.png), [Sektor Transportasi dan Logistik](fleetsight-evidence/H11-mega-menu-transportasi.png), serta screenshot viewport 1157 × 901 dari komentar pengguna. [Homepage sumber](https://www.telkomsel.com/enterprise).

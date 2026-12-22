@@ -34,6 +34,8 @@ Logo & menu utama
 
 SUDAH BAIK Identitas dan pintu masuk Solusi Bisnis serta Insight terlihat. PERLU DITINGKATKAN Jelaskan struktur menu untuk pengguna baru; uji keyboard dan label navigasi.
 
+**H11 — Mega menu:** Solusi Bisnis sudah menyediakan Kategori Solusi, Sektor Bisnis dan Tantangan Bisnis. FleetSight tercantum pada sektor Transportasi dan Logistik. Deskripsi produk IoT terpotong pada viewport desktop yang diuji dan beberapa judul terpotong pada screenshot pengguna 1157 × 901. Pertahankan jalur eksplorasi yang ada dan perbaiki keterbacaan judul/deskripsi serta akses keyboard/mobile. [Lihat audit dan evidence H11](fleetsight-audit.md#h11--mega-menu-membantu-eksplorasi-tetapi-teks-produk-terpotong).
+
 ### CTA konsultasi header
 
 CTA konsultasi header

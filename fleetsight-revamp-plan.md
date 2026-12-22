@@ -6,6 +6,8 @@ Website: [Telkomsel Enterprise](https://www.telkomsel.com/enterprise) · Produk:
 
 **Deliverable:** audit dan evidence, flow/journey, eksplorasi konsep, prototype interaktif responsif di Framer melalui MCP, komponen dan spesifikasi handoff, serta deck case study. Figma/FigJam digunakan bila diperlukan; GitHub menyimpan dokumentasi dan keputusan. Status: audit heuristik awal + walkthrough selesai; prototype dan pengujian pengguna masih direncanakan.
 
+**Penyesuaian scope terbaru:** prioritaskan satu komponen homepage, yaitu mega menu Solusi Bisnis. Gunakan struktur navigasi kategori, sektor dan tantangan yang sudah ada sebagai titik awal, lalu perbaiki keterbacaan pilihan produk dan akses lintas perangkat. Skenario terbatas mencakup Transportasi dan Logistik → FleetSight. Perbaikan halaman FleetSight, form konsultasi dan section homepage lain menjadi pekerjaan lanjutan. Temuan, evidence dan batas pengamatan ada pada [audit H11](fleetsight-audit.md#h11--mega-menu-membantu-eksplorasi-tetapi-teks-produk-terpotong).
+
 ## 1. Tujuan dan arah revamp
 
 Bantu calon pelanggan B2B menemukan solusi armada yang relevan, memahami manfaat dan kelayakannya, lalu mengajukan konsultasi berkualitas dengan effort yang wajar. Pertahankan discovery untuk visitor yang sudah tahu produk maupun yang hanya mengenali masalah; jelaskan alasan rekomendasi, tampilkan informasi yang dapat dipercaya dan dukung keputusan multi-stakeholder. Jangan mengklaim uplift sebelum diukur.

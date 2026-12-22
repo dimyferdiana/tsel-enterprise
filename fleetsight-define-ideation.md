@@ -4,6 +4,8 @@ Status: 23 Desember 2026. Evidence aktual tersedia di [walkthrough 01–14](flee
 
 ## Tujuan dan pengguna
 
+**Perubahan scope:** prototype difokuskan pada komponen mega menu Solusi Bisnis di homepage. Pertahankan jalur kategori, sektor dan tantangan yang telah ada, lalu perbaiki keterbacaan dan orientasi pilihan. Skala dan kebutuhan menjadi opsi lanjutan bila relevan. Alur FleetSight dan form tetap menjadi konteks studi untuk validasi berikutnya. [Audit H11](fleetsight-audit.md#h11--mega-menu-membantu-eksplorasi-tetapi-teks-produk-terpotong).
+
 Fleet/Operations Manager perusahaan transportasi/logistik (primary) ingin melihat posisi, status dan performa armada, menjelaskan kebutuhan kepada decision maker dan berdiskusi dengan vendor. Secondary: business owner (nilai bisnis), IT/engineering (feasibility), procurement (evaluasi vendor). Sales membutuhkan kebutuhan dan kontak yang cukup untuk routing.
 
 **JTBD 1:** Ketika saya ingin meningkatkan efisiensi armada tetapi belum mengenal solusi, bantu saya memahami pilihan yang relevan agar dapat memilih tanpa harus mengetahui istilah teknis.
@@ -58,6 +60,7 @@ P0 berarti perlu terwakili dalam prototype. Urutan fokus desain adalah discovery
 | H08 | Tab Temukan Solusi dan Cari menyerupai field dan tombol aksi | [Audit H08](fleetsight-audit.md#h08--tab-finder-dan-pencarian-menyerupai-field-dan-tombol-aksi) | P0 | Perjelas dua jalur discovery dan state aktif |
 | H09 | Finder semua filter menampilkan 63 produk; search tanpa keyword menampilkan 5 | [Audit H09](fleetsight-audit.md#h09--cakupan-produk-yang-ditampilkan-berbeda-antara-finder-dan-pencarian-kosong) | P0 | Jelaskan cakupan hasil dan akses katalog lengkap |
 | H10 | CTA SME/Enterprise menuju halaman dengan kategori produk yang berbeda dari filter finder | [Audit H10](fleetsight-audit.md#h10--cta-segmen-mengarahkan-pengunjung-ke-pola-katalog-yang-berbeda) | P0 | Jaga konteks segmen, industri dan kebutuhan melalui pola katalog konsisten |
+| H11 | Mega menu menyediakan tiga jalur discovery; sebagian teks produk terpotong dan daftar sektor panjang | [Audit H11](fleetsight-audit.md#h11--mega-menu-membantu-eksplorasi-tetapi-teks-produk-terpotong) | P0 | Nama lengkap, ringkasan jelas, akses daftar penuh dan keyboard/mobile |
 | F07 | Angka tanpa atribusi terlihat di panel | 07 | P0 | Evidence verified, sumber dan konteks |
 | F01/F02/F03 | Form kontekstual; enam field wajib; pilihan ukuran armada opsional dimulai dari 20 | 11–12, audit awal | P0 | Pertahankan konteks, uji minimum, validasi eligibility |
 | H06 | CTA global menuju form umum tanpa konteks FleetSight yang terlihat | [Audit H06](fleetsight-audit.md) | P0 | Pertahankan konteks yang dapat diedit |
@@ -122,6 +125,8 @@ flowchart TD
 ```
 
 ## Design brief eksplorasi visual
+
+**Scope terbaru:** perbaiki section mega menu homepage sebagai komponen terisolasi. Gunakan pengalaman dan konten yang sudah ada sebagai acuan, dengan tiga jalur navigasi tetap tersedia. Tampilan baru harus memperlihatkan nama produk secara utuh, deskripsi ringkas, dan jalur sektor → produk. Halaman FleetSight penuh, lead form dan penggantian section lain menjadi pekerjaan lanjutan.
 
 Tiga konsep menggunakan konten, struktur dan flow yang sama untuk homepage Enterprise dan halaman FleetSight, pada desktop dan mobile. Homepage mencakup value, industri, kebutuhan, rekomendasi, bukti dan CTA. FleetSight mencakup outcome, bukti, cara kerja, manfaat, FAQ dan konsultasi. Pencarian natural, katalog dan direct entry tetap tersedia. Eksplorasi mencakup tipografi, komposisi, warna, imagery, ritme scroll dan interaksi dengan mempertimbangkan identitas Telkomsel. Pilihan konsep dinilai berdasarkan kejelasan discovery dan produk, kemudahan konsultasi, aksesibilitas, mobile, karakter visual dan kelayakan implementasi.
 
