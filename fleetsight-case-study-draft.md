@@ -23,6 +23,10 @@ Sumber: [Homepage](https://www.telkomsel.com/enterprise) · [FleetSight](https:/
 | 13 | Visual exploration dan design system — Connected Industry, Engineering Precision, Operational Story; pilih dengan matriks, responsive & handoff | Tiga konsep, tokens, components dan rationale setelah review |
 | 14 | Validation dan impact — task success, waktu, comprehension, completion dan qualified leads per eligible session; quality guardrails | Rencana test dan KPI, tanpa angka uplift fiktif |
 
+## Pendekatan prototype
+
+Framer melalui MCP menjadi platform utama prototype dan live demo. Figma/FigJam digunakan bila diperlukan, dan GitHub menyimpan evidence serta keputusan. Tampilkan tahapan rapid prototype → early validation → iterasi → refinement motion; tandai rencana dan hasil uji aktual secara terpisah. Lihat [workflow Framer](fleetsight-ai-assisted-framer-workflow.md).
+
 ## Speaker narrative
 
 Mulai dengan task aktual dan screenshot 01–05 yang menunjukkan finder **berhasil**, bukan mengklaim pencarian gagal. Jelaskan kekuatan experience existing; lalu opportunity product evaluation dan konsultasi serta prioritas. Tunjukkan how-might-we, alur saat ini dan usulan, before/after, prototype, design system, rencana validasi dan keterbatasan. Bedakan observasi aktual dari hipotesis dampak dan desain usulan. Gunakan gambar armada, bukan aset tangki.
