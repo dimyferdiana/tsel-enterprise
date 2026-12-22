@@ -1,26 +1,123 @@
-# Define & ideation — FleetSight
+# Define & Ideation — FleetSight
 
-## Sasaran dan pengguna
-Fleet/Operations Manager hipotetis mengelola kendaraan di berbagai lokasi dan membutuhkan informasi untuk memantau armada serta menjelaskan pilihan solusi kepada pengambil keputusan. Kebutuhan ini harus divalidasi melalui interview.
+Status: 22 Desember 2026; evidence aktual tersedia di [walkthrough 01–14](fleetsight-assessment-walkthrough.md) dan [audit](fleetsight-audit.md). Persona, dampak, dan prioritas merupakan hipotesis desain; belum ada interview atau data funnel.
 
-## Problem statement — hipotesis
-Ketika pengelola armada ingin meningkatkan visibilitas operasional tetapi belum mengenal nama produk, ia membutuhkan cara menemukan solusi yang relevan, memahami kemampuan dan kesesuaiannya, lalu berkonsultasi tanpa mengulang konteks. Hambatan aktual pada FleetSight dan besarnya dampak belum diaudit.
+## Tujuan dan pengguna
 
-## How might we
-- Bagaimana menghubungkan kebutuhan pemantauan armada dengan solusi yang relevan?
-- Bagaimana menjelaskan manfaat, cara kerja dan batas solusi kepada stakeholder bisnis dan teknis?
-- Bagaimana membawa konteks kebutuhan ke konsultasi sambil menjaga kualitas lead?
+Fleet/Operations Manager perusahaan transportasi/logistik (primary) ingin melihat posisi, status dan performa armada, menjelaskan kebutuhan kepada decision maker dan berdiskusi dengan vendor. Secondary: business owner (nilai bisnis), IT/engineering (feasibility), procurement (evaluasi vendor). Sales membutuhkan kebutuhan dan kontak yang cukup untuk routing.
 
-## Journey konsep
-Kebutuhan armada → discovery atau pencarian → FleetSight → manfaat dan cara kerja → informasi/FAQ → konsultasi kontekstual → konfirmasi → tindak lanjut sales. Direct entry dan konsultasi umum tetap tersedia.
+**JTBD 1:** Ketika saya ingin meningkatkan efisiensi armada tetapi belum mengenal solusi, bantu saya memahami pilihan yang relevan agar dapat memilih tanpa harus mengetahui istilah teknis.
+**JTBD 2:** Ketika saya menemukan FleetSight, bantu saya menilai manfaat, cara kerja, batasan dan bukti yang kredibel agar dapat membahasnya dengan stakeholder dan konsultasi dengan konteks yang tepat.
 
-## Ide dan validasi
+## Problem statement
+
+Calon pelanggan yang belum mengenal FleetSight dapat menemukan produk melalui kombinasi industri dan kebutuhan (walkthrough 01–05). Namun kejelasan relevansi rekomendasi, konteks klaim, akses navigasi mobile dan effort formulir berpotensi menjadi hambatan saat bergerak dari evaluasi menuju konsultasi. Belum diketahui tingkat atau dampaknya bagi pengguna sebenarnya.
+
+**How might we:** Bagaimana membantu pengelola armada mendapatkan rekomendasi yang masuk akal, percaya pada informasi produk dan berkonsultasi dengan usaha yang wajar tanpa menurunkan kualitas lead?
+
+## Journey saat ini (as-is)
+
+```mermaid
+flowchart TD
+ A["Homepage Enterprise"] --> B["Finder: industri, skala, kebutuhan"]
+ B --> C["4 hasil untuk kombinasi yang diuji"]
+ C --> D["FleetSight"]
+ E["Direct entry mobile"] --> D
+ D --> F["Studi kasus, manfaat, fitur, FAQ"]
+ D --> G["CTA konsultasi"]
+ F --> G
+ G --> H["Modal spesifik FleetSight"]
+ H --> I["Consent, CAPTCHA, Kirim"]
+ I -. belum diuji .-> J["Konfirmasi dan follow-up"]
+ K["Search / katalog / CTA umum"] -. perlu audit .-> L["Jalur alternatif"]
+```
+
+| Tahap | Tindakan/tujuan | Evidence | Potensi friksi | Peluang |
+| --- | --- | --- | --- | --- |
+| Awareness | Buka Enterprise, cari solusi | 01 | Kampanye dan finder bersaing | Entry kebutuhan yang mudah ditemukan |
+| Discovery | Filter industri dan kebutuhan | 02–05 | Label terpotong, perlu memahami kategori; empat hasil | Guided discovery dan alasan rekomendasi |
+| Evaluation | Baca hero, outcome, benefit, diagram, FAQ | 06–10 | Konteks angka, active state; navigasi mobile | Storytelling dengan bukti dan akses section |
+| Consultation | Buka CTA spesifik, review form | 11–14 | Enam field wajib, pilihan armada, overlay | Form kontekstual, progressive enrichment |
+| Follow-up | Menunggu tanggapan sales | Belum diuji | SLA dan routing belum diketahui | Konfirmasi yang jelas; validasi bersama sales |
+
+## Prioritas masalah dan traceability
+
+| ID | Temuan | Evidence | Prioritas prototype | HMW / proposal |
+| --- | --- | --- | --- | --- |
+| H01 | Rute finder berhasil tetapi istilah kategori umum dan label pilihan terpotong | 02–05 | P0 | Jelaskan pilihan dan alasan rekomendasi |
+| H02 | Empat solusi ditampilkan; relevansi perlu dinilai visitor | 05 | P0 | Deskripsi outcome, alasan, compare/ubah filter |
+| F07 | Angka tanpa atribusi terlihat di panel | 07 | P0 | Evidence verified, sumber dan konteks |
+| F01/F02/F03 | Form kontekstual; enam field wajib; ukuran armada mulai 20 | 11–12, audit awal | P0 | Pertahankan konteks, uji minimum, validasi eligibility |
+| H03/F06 | Widget dan layer cookie/modal dapat bersaing secara visual | 05, 08–14, audit awal | P1 | Safe area dan hide/collapse widget saat modal |
+| F04/F05/H04 | Ikon tab generik, sebagian nav mobile tidak terlihat; active state perlu dicek | 10, 13 | P1 | Label deskriptif, visible affordance, sinkronisasi anchor |
+
+## Ide solusi untuk eksplorasi
+
 | Ide | Hipotesis | Validasi |
 | --- | --- | --- |
-| Guided discovery berdasarkan kebutuhan | Pengguna lebih mudah menemukan solusi relevan | Uji task pemantauan kendaraan tanpa menyebut nama produk |
-| Product story seperti brochure | Pengguna lebih memahami kegunaan dan cara kerja | Uji pemahaman dengan pengelola armada dan tim teknis |
-| Form kontekstual | Mengurangi pengulangan informasi | Uji completion serta kualitas dan keterhubungan lead bersama sales |
-| Kelanjutan eksplorasi | Membantu visitor kembali ke informasi relevan | Uji dengan preferensi yang dapat diubah dan izin yang relevan |
+| Guided discovery | Jalur kebutuhan lebih mudah untuk visitor awam | Task tanpa menyebut FleetSight; success dan time |
+| Conversational inquiry (opsional) | Pertanyaan singkat dapat memperjelas intent | Bandingkan dengan filter; sediakan skip & katalog |
+| Digital sales brochure | Urutan cerita meningkatkan pemahaman | Recall manfaat/cara kerja, kebutuhan stakeholder |
+| Lead form kontekstual | Input minimum menurunkan effort | Completion, kualitas kontak dan fit |
+| Returning visitor | Preferensi terkontrol membantu kontinuitas | First visit, consent, reset dan fallback |
 
-## Prioritas berikutnya
-Audit FleetSight desktop/mobile dan dokumentasikan evidence, periksa CTA dan field, validasi produk serta klaim, uji prototipe dengan target pengguna. Audit INTANK sebelumnya ada di arsip sebagai contoh historis, bukan validasi FleetSight.
+## Journey yang diusulkan (to-be)
+
+```mermaid
+flowchart TD
+ A["Homepage atau direct entry"] --> B{"Intent visitor"}
+ B -->|Sudah tahu produk| C["Cari / katalog / FleetSight"]
+ B -->|Punya masalah bisnis| D["Pilih kebutuhan, industri opsional"]
+ B -->|Ingin diskusi| H["Konsultasi umum"]
+ D --> E["Rekomendasi dan alasan relevansi"]
+ E --> C
+ C --> F["Product story: outcome, bukti, cara kerja, FAQ"]
+ F --> G["Konsultasi kontekstual"]
+ C --> G
+ G --> I{"Validasi dan consent"}
+ H --> I
+ I -->|Perlu koreksi| G
+ I -->|Valid| J["Submit: simulasi prototype"]
+ J --> K{"Berhasil?"}
+ K -->|Gagal| L["Retry, pertahankan input"]
+ L --> J
+ K -->|Ya| M["Konfirmasi dan enrichment opsional"]
+ M -. produksi, perlu integrasi .-> N["Sales qualification dan follow-up"]
+```
+
+Jalur error form umum perlu kembali ke form asal pada implementasi. Tidak ada SLA atau performa yang dijanjikan. Pada direct entry, visitor tak perlu mengulang discovery.
+
+## Flow konsultasi dan enrichment
+
+```mermaid
+flowchart TD
+ A["CTA di FleetSight"] --> B["Ringkasan produk + kebutuhan"]
+ B --> C["Nama, perusahaan, satu kontak, intent"]
+ C --> D{"Valid dan consent?"}
+ D -->|Tidak| E["Inline error + fokus"]
+ E --> C
+ D -->|Ya| F["Loading / cegah duplikasi"]
+ F --> G{"Submit berhasil?"}
+ G -->|Tidak| H["Pesan error, retry"]
+ H --> F
+ G -->|Ya| I["Konfirmasi"]
+ I --> J{"Tambah detail?"}
+ J -->|Ya| K["Jumlah armada, bidang, skala, timeline"]
+ J -->|Lewati| L["Selesai"]
+ K --> L
+```
+
+## Konsep prioritas wireframe
+
+1. Homepage default: value, intent, finder, hasil dan konsultasi umum.
+2. Hasil: FleetSight dengan alasan relevansi; kartu lain, perbandingan, reset filter.
+3. Product brochure: problem armada → visual tracking/sensor → outcome → detail kemampuan → bukti/FAQ → CTA. Gunakan data ilustratif yang ditandai.
+4. Form simulasi dengan service states dan konteks yang terlihat.
+5. Homepage returning visitor yang mengizinkan personalisasi; pengalaman default tetap utuh.
+
+## Eksperimen dan keputusan
+
+- Uji pencarian kebutuhan dan nama FleetSight, CTA global, mobile discovery, dan state form tanpa submit nyata.
+- Review prototype dengan 3–5 calon pengguna jika tersedia, serta sales/product owner; ukur task success, waktu, pemahaman, completion; dokumentasikan temuan.
+- Klarifikasi kriteria lead, eligibility ukuran armada, sumber klaim, kebijakan consent, akses analytics dan aturan rekomendasi.
+- Bandingkan konsep visual A/B/C dengan IA dan copy sama. Rekomendasi final setelah evaluasi.

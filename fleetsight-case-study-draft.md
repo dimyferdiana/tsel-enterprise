@@ -1,42 +1,39 @@
-# Draft Case Study — Telkomsel Enterprise × FleetSight
+# Draft case study — Telkomsel Enterprise × FleetSight
 
-Status: draft, 22 Desember 2026. Pilot produk diganti menjadi FleetSight. Audit 21 Desember menggunakan INTANK; screenshot, alur dan hasilnya adalah bukti historis untuk INTANK, bukan bukti FleetSight. Audit khusus FleetSight diperlukan sebelum mengklaim temuan pada produk ini.
+Status: draft, 22 Desember 2026. Ini adalah UX design challenge dengan FleetSight sebagai pilot. Temuan berasal dari walkthrough situs publik, satu evaluator, tanpa submit, analytics atau riset pengguna. Screenshot aktual tersedia di [Assessment walkthrough 01–14](fleetsight-assessment-walkthrough.md). Archive INTANK bukan evidence aktif.
 
-Sumber produk: https://www.telkomsel.com/enterprise/product-list-iot/fleetsight
-
-## Arah dan ruang lingkup
-Membantu calon pelanggan yang mengelola armada menemukan solusi, memahami kegunaan FleetSight, lalu berkonsultasi dengan konteks kebutuhan. Persona awal: fleet/operations manager pada perusahaan logistik, beserta decision maker, IT dan procurement. Ini hipotesis, bukan hasil interview.
-
-Halaman resmi menjelaskan pemantauan lokasi dan status kendaraan, analisis operasional, perilaku pengemudi, dashboard, notifikasi, serta pertanyaan seputar kendaraan dan area tanpa sinyal. Contoh visual produk dan data dashboard adalah konsep; verifikasi fungsi, spesifikasi, klaim dan studi kasus dengan product owner. Angka yang ditampilkan pada situs tidak digunakan sebagai janji universal.
+Sumber: [Homepage](https://www.telkomsel.com/enterprise) · [FleetSight](https://www.telkomsel.com/enterprise/product-list-iot/fleetsight)
 
 ## Draft slide deck (14 slide)
-01. Cover — Telkomsel Enterprise Website Revamp: From Business Needs to Consultation; FleetSight sebagai pilot. Visual: desain hero final; nama, peran, konteks challenge.
-02. Existing experience — screenshot homepage D29 dan mobile M05; soroti katalog, navigasi dan finder yang sudah ada, serta kebutuhan memahami entry point. Audit: 21 Des 2026.
-03. Finding: kebutuhan belum tentu cocok dengan bahasa pencarian — M33 (pencarian “pantau stok bahan bakar” tidak menghasilkan produk) dan M32 (nama INTANK ditemukan). Ini skenario historis INTANK; jangan menyebutnya hasil pencarian FleetSight. Hipotesis: visitor yang belum mengenal istilah produk mungkin kesulitan.
-04. Finding: jalur discovery menghasilkan konteks berbeda — D34, D35, D43 atau M16. Perbedaan klasifikasi fuel/industrial terjadi pada INTANK dan Fuel Management System; bukan temuan FleetSight. Hipotesis: perlu usaha tambahan untuk menemukan dan membandingkan solusi.
-05. Finding: konsultasi dan konteks — D10 + D19, D15 atau M25: CTA global dari INTANK membawa ke form umum, sedangkan CTA produk membuka form spesifik. Jangan menyimpulkan bahwa FleetSight menunjukkan perilaku yang sama sebelum diuji. Hipotesis dampak pada completion dan lead memerlukan data.
-06. Finding: aksesibilitas dan mobile — D36, M07, M19 sesuai laporan audit. D36 adalah temuan navigasi homepage; M19 berasal dari INTANK. Jelaskan masing-masing dan hindari generalisasi yang belum diuji.
-07. Scope dan opportunity — kekuatan existing: kategori, finder, search, TED dan studi kasus; rumuskan opportunity discovery, evaluation dan consultation. Labeli dampak sebagai hipotesis, bukan hasil bisnis.
-08. Pengguna dan problem statement — persona hipotetis fleet operations manager; masalah: menemukan solusi pemantauan armada dan mengevaluasi kecocokan sebelum menghubungi sales. Validasi discovery FleetSight melalui walkthrough dan interview.
-09. Proposed journey — kebutuhan armada → rekomendasi FleetSight → manfaat/cara kerja/bukti → konsultasi dengan konteks → konfirmasi. Sediakan jalur bagi visitor yang belum tahu produk dan direct entry dari campaign.
-10. Homepage concept — hero, guided discovery, alasan rekomendasi dan CTA. Anotasi before/after; gunakan evidence homepage, dan tandai visual after sebagai proposal.
-11. FleetSight product story — pendekatan seperti sales brochure: masalah operasional → pemantauan kendaraan → data pada dashboard → manfaat → FAQ → CTA. Visual sinematik dan scroll sebagai pendukung, dengan alternatif navigasi langsung dan reduced motion. Jangan menggunakan foto tangki sebagai representasi perangkat armada.
-12. Consultation flow — topik FleetSight terbawa, input minimum yang disepakati sales, enrichment opsional, validasi, success dan fallback. Form adalah simulasi jika belum terintegrasi. Definisi lead dan SLA belum tervalidasi.
-13. Design direction dan system — bandingkan tiga konsep memakai konten dan struktur yang sama; tampilkan pilihan, alasan dan trade-off, token serta komponen responsif. Catat skor sebagai penilaian desainer jika belum diuji.
-14. Validation dan impact — task success, waktu menemukan produk, pemahaman, form completion dan qualified leads per eligible session; guardrail kualitas lead, aksesibilitas, performa. Tanpa baseline, tidak mengklaim uplift. Tampilkan rencana riset dan prototype.
 
-## Screenshot evidence yang dapat digunakan
-- Homepage desktop: archive/intank/telkomsel-enterprise-audit/evidence/D29-home-desktop-stable.jpg
-- Homepage mobile: archive/intank/telkomsel-enterprise-audit/evidence/M05-home-hero-mobile.jpg
-- Perbandingan pencarian historis INTANK: M32-mobile-exact-search-recent.jpg dan M33-mobile-need-search-results.jpg.
-- Discovery historis: D34-challenge-fuel-group.jpg, D35-challenge-industrial-group.jpg, D43-desktop-two-results-stable.jpg.
-- Konsultasi historis INTANK: D10-intank-hero.jpg, D15-intank-form-fields.jpg, D19-general-consultation-form.jpg.
-- Accessibility homepage: D36-home-keyboard-focus.jpg; mobile navigation M07-mobile-menu.jpg.
-Semua file bernama pendek di atas berada di archive/intank/telkomsel-enterprise-audit/evidence/. Tambahkan screenshot FleetSight baru setelah audit, lengkap dengan viewport, tanggal, langkah, temuan dan batasnya.
+| # | Slide / narrative | Screenshot atau visual |
+| --- | --- | --- |
+| 01 | Cover — Telkomsel Enterprise Website Revamp: From Business Needs to Consultation; FleetSight sebagai pilot, nama dan peran | Cover konseptual, bukan UI existing |
+| 02 | Existing experience — homepage dan finder: fondasi sudah tersedia; skenario fleet manager baru | [01](fleetsight-evidence/walkthrough/01-homepage.jpg), [02](fleetsight-evidence/walkthrough/02-industry-picker.jpg) |
+| 03 | Discovery — route berhasil menghasilkan FleetSight; label dan alasan rekomendasi bisa diperjelas (H01/H02) | [03](fleetsight-evidence/walkthrough/03-needs-picker.jpg), [04](fleetsight-evidence/walkthrough/04-needs-selected.jpg), [05](fleetsight-evidence/walkthrough/05-filter-results.jpg) |
+| 04 | Product evaluation — hero, benefit, fitur dan FAQ tersedia; klaim angka butuh konteks (F07), bantu pengambilan keputusan | [06](fleetsight-evidence/walkthrough/06-fleetsight-hero.jpg), [07](fleetsight-evidence/walkthrough/07-case-study.jpg), [08](fleetsight-evidence/walkthrough/08-benefits.jpg), [09](fleetsight-evidence/walkthrough/09-features.jpg), [10](fleetsight-evidence/walkthrough/10-faq.jpg) |
+| 05 | Conversion — konteks modal sudah baik, enam field wajib, range armada mulai 20; effort dan eligibility perlu validasi (F01/F02/F03) | [11](fleetsight-evidence/walkthrough/11-consultation-modal.jpg), [12](fleetsight-evidence/walkthrough/12-consent-and-submit.jpg) |
+| 06 | Mobile/accessibility — sebagian anchor tidak terlihat, tab ikon generik, overlay widget perlu perhatian (F04/F05/H03) | [13](fleetsight-evidence/walkthrough/13-mobile-hero.jpg), [14](fleetsight-evidence/walkthrough/14-mobile-consultation.jpg) |
+| 07 | Opportunity & scope — discovery, evaluation, consultation; prioritization dan batas audit | Matrix [audit](fleetsight-audit.md) |
+| 08 | Persona dan JTBD, problem statement, HMW (hipotesis) | Journey map dan pain points |
+| 09 | As-is vs to-be user flow; direct entry dan jalur umum (belum diuji) | [Flowcharts](fleetsight-define-ideation.md) |
+| 10 | Homepage proposal — guided discovery, alasan rekomendasi, opsi pencarian/katalog | Before 01–05 dan wireframe/proposal |
+| 11 | FleetSight product story — digital sales brochure: problem, cara kerja, outcome, bukti, FAQ, CTA; kontrol navigasi/reduced motion | Before 06–10 dan proposed visual; claim terverifikasi atau tidak digunakan |
+| 12 | Proposed consultation — konteks, field minimum dengan sales, error/loading/success dan enrichment | Before 11–14, annotated mockup dan flow form |
+| 13 | Visual exploration dan design system — Connected Industry, Engineering Precision, Operational Story; pilih dengan matriks, responsive & handoff | Tiga konsep, tokens, components dan rationale setelah review |
+| 14 | Validation dan impact — task success, waktu, comprehension, completion dan qualified leads per eligible session; quality guardrails | Rencana test dan KPI, tanpa angka uplift fiktif |
 
-## Audit lanjutan FleetSight
-- [ ] Desktop dan mobile: direct entry dan jalur discovery menggunakan kebutuhan operasional armada; uji query aktual dan catat hasil.
-- [ ] Screenshot hero, manfaat, fitur, cara kerja, FAQ, bukti dan CTA.
-- [ ] Periksa CTA header dan produk, konteks yang terbawa, field wajib, validasi, overlay, keyboard dan screen reader; jangan submit data nyata.
-- [ ] Validasi status, fitur dan attribution klaim hasil serta studi kasus bersama product owner.
-- [ ] Uji dengan calon pengguna dan sales; tentukan baseline, definisi qualified lead, dan ketersediaan data.
+## Speaker narrative
+
+Mulai dengan task aktual dan screenshot 01–05 yang menunjukkan finder **berhasil**, bukan mengklaim pencarian gagal. Jelaskan kekuatan experience existing; lalu opportunity product evaluation dan konsultasi serta prioritas. Tunjukkan how-might-we, alur saat ini dan usulan, before/after, prototype, design system, rencana validasi dan keterbatasan. Bedakan observasi aktual dari hipotesis dampak dan desain usulan. Gunakan gambar armada, bukan aset tangki.
+
+## Checklist deck
+
+- [x] Evidence FleetSight desktop dan mobile; langkah bernomor dan task di bawah screenshot.
+- [x] Temuan, as-is/to-be flow dan rencana presentation.
+- [ ] Validasi CTA global, mobile discovery, search, UI states dan klaim produk.
+- [ ] Buat visual konsep dengan konten sebanding, review matriks, desain terpilih dan prototype.
+- [ ] Uji peserta, review sales/engineering, catat fakta, batasan dan next step.
+- [ ] Update deck PowerPoint setelah review draft ini; jangan gunakan evidence atau kesimpulan INTANK.
+
+[Walkthrough](fleetsight-assessment-walkthrough.md) · [Audit](fleetsight-audit.md) · [Define & ideation](fleetsight-define-ideation.md) · [Rencana](fleetsight-revamp-plan.md)

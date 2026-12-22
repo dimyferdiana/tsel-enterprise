@@ -1,7 +1,7 @@
-# Audit awal UX FleetSight — 22 Desember 2026
+# Audit UX FleetSight — 22 Desember 2026
 
-## Cakupan dan metode
-Review heuristik satu evaluator pada halaman FleetSight melalui Chrome: desktop viewport yang tersedia (screenshot 1440 × 883) dan emulasi mobile 390 × 844. Desktop: buka halaman, dismiss cookie dengan “Nanti saja”, klik CTA hero, periksa modal tanpa mengisi atau mengirim. Mobile: buka ulang halaman dan periksa tampilan awal serta struktur aksesibel. Ini bukan usability test pengguna; dampak dan prioritas adalah hipotesis. Belum menguji discovery/search, CTA global, seluruh state form, FAQ, keyboard, screen reader, performance, dan perangkat fisik. Tidak ada data dikirim.
+## Cakupan dan metode (audit awal + walkthrough lanjutan)
+Review heuristik satu evaluator pada halaman FleetSight melalui Chrome: desktop viewport yang tersedia (screenshot 1440 × 883) dan emulasi mobile 390 × 844. Desktop: buka halaman, dismiss cookie dengan “Nanti saja”, klik CTA hero, periksa modal tanpa mengisi atau mengirim. Mobile: buka ulang halaman dan periksa tampilan awal serta struktur aksesibel. Ini bukan usability test pengguna; dampak dan prioritas adalah hipotesis. Pada audit awal belum menguji discovery/search, CTA global, seluruh state form, FAQ, keyboard, screen reader, performance, dan perangkat fisik. Walkthrough lanjutan pada tanggal yang sama menguji discovery menggunakan filter homepage desktop, studi kasus, manfaat, fitur, FAQ, CTA bawah, modal dan entry mobile. [14 screenshot dengan langkah dan task](fleetsight-assessment-walkthrough.md). Tidak ada data dikirim.
 
 Sumber: https://www.telkomsel.com/enterprise/product-list-iot/fleetsight
 
@@ -49,10 +49,52 @@ Sumber: https://www.telkomsel.com/enterprise/product-list-iot/fleetsight
 ## Hal yang sudah baik
 Hero menjelaskan pengelolaan armada dengan data real-time dan menyediakan CTA produk serta video. Ada anchor section, manfaat, FAQ dan produk terkait. Form kontekstual sudah tersedia. Hal-hal ini merupakan fondasi yang dapat dipertahankan.
 
+## Temuan walkthrough homepage → FleetSight (22 Desember 2026)
+
+### H01 — Finder berhasil, namun affordance filter dapat diperjelas
+**Observasi:** Transportasi dan Logistik, semua skala, Efisiensi & Produktivitas Aset menghasilkan empat produk; FleetSight pertama. Label kebutuhan terlihat terpotong saat dipilih; dropdown tetap terbuka hingga ditutup dan tombol panah digunakan.
+**Dampak potensial:** visitor perlu memahami istilah dan memastikan pilihan; rute yang diuji berhasil dan bukan kegagalan discovery.
+**Rekomendasi:** prioritaskan guided intent, label terbaca, state terpilih dan aksi yang jelas.
+**Evidence:** [02](fleetsight-evidence/walkthrough/02-industry-picker.jpg), [03](fleetsight-evidence/walkthrough/03-needs-picker.jpg), [04](fleetsight-evidence/walkthrough/04-needs-selected.jpg), [05](fleetsight-evidence/walkthrough/05-filter-results.jpg).
+
+### H02 — Empat solusi ditemukan; konteks rekomendasi dapat dibuat lebih eksplisit
+**Observasi:** pada kombinasi yang diuji, FleetSight, IoT Asset Performance Management, IoT Smart Manufacturing dan NB-IoT muncul. Kartu menampilkan ringkasan singkat; FleetSight dapat dibuka. Tidak menyimpulkan bahwa FleetSense tidak pernah muncul di kombinasi lain.
+**Dampak potensial:** visitor belum mengenal produk mungkin perlu membandingkan deskripsi sendiri.
+**Rekomendasi:** jelaskan alasan rekomendasi dari kebutuhan yang dipilih dan opsi membandingkan/mengubah pilihan.
+**Evidence:** [05 hasil](fleetsight-evidence/walkthrough/05-filter-results.jpg), [06 hero](fleetsight-evidence/walkthrough/06-fleetsight-hero.jpg).
+
+### H03 — Widget bersamaan dengan konten, CTA dan dialog
+**Observasi:** widget TED terlihat di area kanan bawah saat hasil filter, evaluasi fitur/FAQ, modal desktop dan modal mobile. Dalam beberapa screenshot area widget bertumpuk secara visual dengan CTA/diagram/field. Belum menguji apakah klik atau input benar-benar terblokir.
+**Dampak potensial:** perhatian berkompetisi dan area aksi dapat kurang nyaman.
+**Rekomendasi:** uji layering, safe area, collapse/hide ketika modal aktif; jangan meniadakan akses bantuan tanpa alternatif.
+**Evidence:** [05 hasil](fleetsight-evidence/walkthrough/05-filter-results.jpg), [11 form](fleetsight-evidence/walkthrough/11-consultation-modal.jpg), [12 akhir form](fleetsight-evidence/walkthrough/12-consent-and-submit.jpg), [14 mobile form](fleetsight-evidence/walkthrough/14-mobile-consultation.jpg).
+
+### H04 — Periksa sinkronisasi indikator anchor section
+**Observasi:** ketika FAQ remote area terbuka dan CTA bawah sebagian terlihat, indikator navigasi menandai Hubungi Kami. Ini mungkin perilaku scroll-spy ketika dua section berada di viewport; bukan bukti link rusak.
+**Dampak potensial:** visitor kurang yakin section aktif.
+**Rekomendasi:** uji scroll, klik anchor, threshold active state dan keyboard pada berbagai viewport.
+**Evidence:** [10 FAQ](fleetsight-evidence/walkthrough/10-faq.jpg).
+
+### Bukti konfirmasi lanjutan
+- CTA bawah juga membuka modal spesifik FleetSight ([11](fleetsight-evidence/walkthrough/11-consultation-modal.jpg)); CTA hero mobile sama ([14](fleetsight-evidence/walkthrough/14-mobile-consultation.jpg)). CRM belum diverifikasi.
+- Manfaat, diagram dan FAQ dapat diakses melalui anchor ([07](fleetsight-evidence/walkthrough/07-case-study.jpg), [08](fleetsight-evidence/walkthrough/08-benefits.jpg), [09](fleetsight-evidence/walkthrough/09-features.jpg), [10](fleetsight-evidence/walkthrough/10-faq.jpg)).
+- Form empty state dan area consent diperiksa ([12](fleetsight-evidence/walkthrough/12-consent-and-submit.jpg)); tidak ada submit atau input data pribadi.
+
+## Prioritas prototype (hipotesis)
+
+| Prioritas | Finding | Fokus |
+| --- | --- | --- |
+| P0 | H01, H02 | Discovery, rekomendasi |
+| P0 | F07 | Kredibilitas dan evaluasi |
+| P0 | F01, F02, F03 | Konteks, minimum field dan eligibility |
+| P1 | F04, F05, F06, H03, H04 | Navigasi, aksesibilitas, layering |
+
 ## Pekerjaan lanjutan
-- [ ] Audit discovery dari homepage, kata kunci dan perbandingan FleetSight/FleetSense.
-- [ ] Bandingkan CTA header dengan CTA produk dan cek konteks pada form umum.
-- [ ] Uji modal di mobile, validation/error, fokus, keyboard, screen reader dan widget tanpa submit.
-- [ ] Dokumentasikan manfaat, fitur, FAQ dan bukti pelanggan dengan screenshot tambahan.
+- [x] Audit jalur finder homepage desktop menuju FleetSight dan screenshot bernomor.
+- [x] Dokumentasikan manfaat, fitur, FAQ dan modal CTA bawah.
+- [x] Periksa hero dan modal mobile tanpa submit.
+- [ ] Uji pencarian berdasarkan nama/kebutuhan, discovery mobile, pembanding FleetSense dan jalur katalog.
+- [ ] Bandingkan CTA header/global dan CTA produk, verifikasi form umum.
+- [ ] Uji validation/error, fokus, keyboard, screen reader, touch target, widget dan performance.
 - [ ] Verifikasi sumber angka, eligibility <20 kendaraan dan field minimum dengan stakeholder.
-- [ ] Uji dengan calon pengguna, ukur baseline dan dampak bisnis sebelum menyimpulkan hasil.
+- [ ] Uji dengan calon pengguna, ukur baseline, lead quality dan dampak sebelum menyimpulkan hasil.
