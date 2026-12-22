@@ -4,7 +4,7 @@
 
 Website: [Telkomsel Enterprise](https://www.telkomsel.com/enterprise) · Produk: [FleetSight](https://www.telkomsel.com/enterprise/product-list-iot/fleetsight). Struktur ini memulihkan cakupan rencana challenge awal, dengan evidence aktual FleetSight, bukan INTANK. Dokumen historis INTANK tetap di archive/intank/.
 
-**Deliverable:** FigJam research/flow, audit dengan evidence, tiga konsep visual, Figma final + design system, prototype web interaktif (Vercel bila tersedia), dan deck presentasi. Status: audit heuristik awal + walkthrough selesai, sisanya masih rencana.
+**Deliverable:** audit dan evidence, flow/journey, eksplorasi konsep, prototype interaktif responsif di Framer melalui MCP, komponen dan spesifikasi handoff, serta deck case study. Figma/FigJam digunakan bila diperlukan; GitHub menyimpan dokumentasi dan keputusan. Status: audit heuristik awal + walkthrough selesai; prototype dan pengujian pengguna masih direncanakan.
 
 ## 1. Tujuan dan arah revamp
 
@@ -157,16 +157,21 @@ Mengikuti eksplorasi v2 yang aktif; semua menggunakan IA dan copy sebanding untu
 
 Skor 1–5, beri alasan dan evidence. Belum ada pemenang tervalidasi. Operational Story adalah arah storytelling yang layak dieksplorasi berdasarkan ide user, bukan keputusan final. [Visual exploration v2](telkomsel-visual-exploration-v2/index.html).
 
-## 10. Figma, design guideline dan engineering handoff
+## 10. Framer, design system dan engineering handoff
 
-- FigJam: screenshot, sticky finding ID, clustering, HMW, user journey, as-is/to-be dan scope.
-- Figma: desktop/mobile frames, grid, typography, semantic color tokens, spacing, border/radius, elevation, iconography dan motion/reduced-motion.
-- Component map: navigation, filter, recommendation card, CTA, story section, evidence card, accordion, form field, modal, toast; variants/default/focus/error/disabled/loading.
-- Handoff: variables/tokens, responsive breakpoints, component states, accessibility annotations, interactions, CMS content model dan asset notes. Review kesesuaian guideline resmi jika diberikan.
+- FigJam atau Mermaid di GitHub: evidence, clustering, HMW, user journey dan flow.
+- Framer melalui MCP: bangun prototype awal pada fidelity secukupnya, lalu sempurnakan layout, responsive, komponen dan interaksi setelah feedback. Edit manual di Framer bila interaksi tertentu belum dapat dibuat melalui MCP.
+- Figma digunakan sebagai pendukung bila diperlukan untuk visual exploration atau dokumentasi design system.
+- Definisikan typography, semantic color, spacing, grid, iconography, motion dan reduced-motion; buat component map untuk navigation, discovery, card, CTA, accordion, form dan modal.
+- Dokumentasikan breakpoints, states, perilaku interaksi, accessibility, content model dan asset notes untuk engineering handoff. Konfirmasi guideline resmi bila tersedia.
 
-## 11. Tools dan prototype deliverables
+## 11. Tools, Framer Free dan deliverables
 
-FigJam (research), Figma (wireframe, konsep, final, components), GitHub (versioning dan evidence), prototype web (React/TypeScript atau stack yang sesuai), Vercel deployment jika diizinkan. Prototype menggunakan dummy data dan tidak tersambung ke CRM atau Telkomsel. Buat README skenario demo dan urutan penggunaan.
+Framer + MCP adalah platform utama untuk desain dan prototype; GitHub menyimpan evidence, flow, keputusan dan dokumentasi. ChatGPT membantu synthesis dan ideation; FigJam/Figma bersifat pendukung. Gunakan Framer preview untuk review dan uji; publikasi demo hanya jika disetujui. Prototype memakai data contoh dan tidak terhubung ke CRM atau mengirim lead.
+
+**Paket Free:** [halaman harga Framer](https://www.framer.com/pricing) mencantumkan MCP server dan domain Framer gratis pada paket Free. Workspace gratis tanpa subscription memiliki 500 kredit untuk mencoba fitur Agents menurut [dokumentasi kredit Framer](https://www.framer.com/help/articles/how-ai-credits-and-agents-pricing-work/). Kredit Agents tidak otomatis berarti seluruh interaksi MCP melalui ChatGPT memiliki biaya atau kuota yang sama; periksa usage akun dan syarat saat digunakan. Custom domain memerlukan paket berbayar menurut halaman harga; batas, pricing, publishing dan akses project dapat berubah. Uji akses dan interaksi yang diperlukan pada project aktual sebelum menyimpulkan semua scope dapat dilakukan gratis.
+
+Buat catatan URL/versi prototype, skenario demo, state dan batas integrasi. Kemampuan MCP untuk motion lanjutan perlu diuji; sediakan fallback statis dan review manual jika diperlukan. Vercel dan React hanya alternatif bila ada kebutuhan yang tidak terpenuhi, bukan deliverable utama.
 
 ## 12. Expected results dan pengukuran
 
@@ -186,9 +191,9 @@ Event usulan: `discovery_start`, `filter_apply`, `recommendation_view`, `product
 | --- | --- | --- |
 | 1 | Discover: walkthrough, audit, evidence, research gap | Evidence ID jelas; observed vs hypothesis |
 | 2 | Define & ideate: JTBD, flow, IA, content draft | Traceability problem → solusi; prototype scope disepakati |
-| 3 | Tiga visual concept + wireframe, pilih arah | Konten sebanding; matriks dan rationale |
-| 4 | Figma final, system, prototype desktop/mobile | Main journey berjalan; key states, reduced motion |
-| 5 | Quick validation, iterasi dan deck | Skenario demo, hasil yang benar-benar didapat, batasan |
+| 3 | Rapid prototyping alur utama di Framer melalui MCP | Discovery, product story dan form simulasi dapat diuji |
+| 4 | Early usability validation dan iterasi | Temuan, keputusan, state dan responsivitas |
+| 5 | Visual, motion, sistem komponen dan deck | Prototype Framer dipoles; reduced motion, hasil dan batasan |
 
 Estimasi lima hari kerja usulan; menyesuaikan akses, review, dan waktu desain. Quality gate: tidak ada INTANK evidence aktif, setiap finding memiliki screenshot/observasi dan batas, no real submit, cek tautan/keyboard/mobile, label konsep, klaim dan data terverifikasi atau dihilangkan.
 
