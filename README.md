@@ -11,6 +11,8 @@ FleetSight adalah pilot aktif studi UX revamp website Enterprise dengan tujuan d
 6. [Explorasi visual v2](telkomsel-visual-exploration-v2/index.html)
 7. [Screenshot evidence walkthrough](fleetsight-evidence/walkthrough/) dan [audit awal](fleetsight-evidence/)
 
+8. [AI-assisted design & Framer workflow](fleetsight-ai-assisted-framer-workflow.md)
+
 ## Status
 Walkthrough desktop homepage → FleetSight → modal konsultasi, serta pengecekan hero/form mobile, selesai pada 22 Desember 2026. Tidak ada submission, data analytics maupun interview. Search, CTA global, mobile homepage discovery, validation states, aksesibilitas menyeluruh dan performance masih terjadwal. Prototype aktif konseptual dan belum terhubung ke layanan Telkomsel.
 
