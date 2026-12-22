@@ -107,6 +107,10 @@ flowchart TD
  K --> L
 ```
 
+## Konsep prioritas prototype Framer
+
+Bangun alur awal melalui Framer dan MCP pada fidelity yang cukup untuk menguji hipotesis; lanjutkan refinement setelah feedback. Figma dapat dipakai bila diperlukan. Lihat [workflow dan rencana validasi](fleetsight-ai-assisted-framer-workflow.md).
+
 ## Konsep prioritas wireframe
 
 1. Homepage default: value, intent, finder, hasil dan konsultasi umum.
