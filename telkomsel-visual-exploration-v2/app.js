@@ -29,7 +29,7 @@ const data = {
     ],
     contactTitle: 'Mari bicarakan langkah berikutnya.', contactText: 'Ceritakan kebutuhan bisnis Anda. Tim kami akan membantu menemukan titik awal yang tepat.',
   },
-  intank: {
+  fleetsight: {
     label: 'INTERNET OF THINGS / FLEETSIGHT',
     title: ['Setiap armada.', 'Lebih terlihat.'],
     description: 'Pantau lokasi dan aktivitas armada Anda untuk mendukung keputusan operasional.',
@@ -64,7 +64,7 @@ const data = {
 const app = document.querySelector('#app');
 const theme = document.querySelector('#theme');
 const page = document.querySelector('#page');
-const sources = { home: 'https://www.telkomsel.com/enterprise', intank: 'https://www.telkomsel.com/enterprise/product-list-iot/fleetsight' };
+const sources = { home: 'https://www.telkomsel.com/enterprise', fleetsight: 'https://www.telkomsel.com/enterprise/product-list-iot/fleetsight' };
 let scene = 0;
 let activeNeed = -1;
 let ticking = false;
@@ -115,14 +115,14 @@ function solutions(d, home) {
     <div class="scene-controls" aria-label="${home ? 'Pilih solusi' : 'Pilih tahapan cara kerja'}">${d.steps.map((item, index)=>`<button data-scene-control="${index}" aria-pressed="${index===0}"><span>0${index+1}</span>${item[0]}</button>`).join('')}</div>
     <div class="scene-layout">
       <div class="scene-sticky">${visualPanel(home)}<div class="scene-progress"><span id="progress-label">01 / 03</span><div><i></i></div><span>${home ? 'Solusi' : 'Alur proses'}</span></div></div>
-      <div class="scene-steps">${d.steps.map((item,index)=>`<article id="scene-${index}" class="scene-step ${index===0?'is-active':''}" data-step="${index}"><p class="step-number">0${index+1} / ${item[0]}</p><h3>${item[1]}.</h3><p>${item[2]}</p>${home ? (index===0?`<button class="text-link" data-page-open="intank">${item[3]} ${arrow}</button>`:`<a class="text-link" href="#contact">${item[3]} ${arrow}</a>`) : ''}</article>`).join('')}</div>
+      <div class="scene-steps">${d.steps.map((item,index)=>`<article id="scene-${index}" class="scene-step ${index===0?'is-active':''}" data-step="${index}"><p class="step-number">0${index+1} / ${item[0]}</p><h3>${item[1]}.</h3><p>${item[2]}</p>${home ? (index===0?`<button class="text-link" data-page-open="fleetsight">${item[3]} ${arrow}</button>`:`<a class="text-link" href="#contact">${item[3]} ${arrow}</a>`) : ''}</article>`).join('')}</div>
     </div>
   </section>`;
 }
 
 function proof(d, home) {
   return `<section class="proof" id="stories"><div class="proof-visual" role="img" aria-label="Ilustrasi petugas di fasilitas industri"><span>ILUSTRASI OPERASIONAL</span></div><div class="proof-copy"><p class="eyebrow"><span></span>Solusi armada</p><h2>${d.proofTitle}</h2><p>Jelajahi solusi FleetSight untuk visibilitas dan pengelolaan armada. Informasi dan penerapan perlu disesuaikan dengan kebutuhan bisnis.</p><a class="text-link" href="https://www.telkomsel.com/enterprise/product-list-iot/fleetsight" target="_blank" rel="noreferrer">Pelajari FleetSight ${arrow}</a><div class="proof-foot">FleetSight <span>×</span> Telkomsel Enterprise</div></div></section>
-  <section class="insight section-pad" id="insight"><p class="eyebrow"><span></span>${d.detailLabel}</p><div><h2>${d.detailTitle}</h2><p>${d.detailText}</p><a class="text-link" href="${sources[home?'home':'intank']}" target="_blank" rel="noreferrer">${d.detailLink} ${arrow}</a></div></section>`;
+  <section class="insight section-pad" id="insight"><p class="eyebrow"><span></span>${d.detailLabel}</p><div><h2>${d.detailTitle}</h2><p>${d.detailText}</p><a class="text-link" href="${sources[home?'home':'fleetsight']}" target="_blank" rel="noreferrer">${d.detailLink} ${arrow}</a></div></section>`;
 }
 
 function contact(d, home) {
