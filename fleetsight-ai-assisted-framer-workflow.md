@@ -1,6 +1,6 @@
 # Assessment pendekatan — AI-Assisted Design & Framer untuk FleetSight
 
-**Status:** usulan workflow untuk case study · 22 Desember 2026  
+**Status:** pendekatan utama yang dipilih untuk case study · 22 Desember 2026  
 **Scope:** prototype homepage Telkomsel Enterprise → discovery → FleetSight → konsultasi.
 
 ## Tujuan dan posisi
@@ -46,6 +46,10 @@ Gunakan fidelity secukupnya pada pengujian pertama. Jika feedback belum mendukun
 | Framer | Review dan penyempurnaan visual, responsive, motion, interaksi dan demo |
 
 Menurut [dokumentasi Framer MCP](https://www.framer.com/help/articles/what-you-can-do-with-framer-mcp/), agent dapat mengedit halaman, layout, konten, CMS dan breakpoint dengan hasil yang dapat diedit di Framer. Kemampuan MCP untuk setiap interaksi dan motion lanjutan perlu diuji langsung pada project; penyempurnaan manual atau solusi lain mungkin diperlukan. Dokumentasi proyek tetap di GitHub, sedangkan project Framer menjadi sumber untuk prototype visual/interaktif; catat URL dan versi pada decision log saat tersedia.
+
+## Paket Free dan batas yang perlu diuji
+
+[Framer Pricing](https://www.framer.com/pricing) mencantumkan MCP server pada paket Free, beserta domain Framer gratis. [Dokumentasi kredit](https://www.framer.com/help/articles/how-ai-credits-and-agents-pricing-work/) menyebut workspace gratis tanpa subscription mendapat 500 kredit untuk mencoba Agents. Jangan menyamakan kredit Agents dengan pemakaian MCP melalui ChatGPT tanpa verifikasi akun; syarat dan harga dapat berubah. Custom domain memerlukan paket berbayar menurut halaman harga. Akses project, kuota yang berlaku dan kemampuan motion tertentu belum diuji pada project ini.
 
 ## Hipotesis prioritas untuk divalidasi
 
@@ -96,7 +100,7 @@ Estimasi lima hari adalah target indikatif untuk pilot, bergantung pada ketersed
 
 | Keputusan / asumsi | Status | Evidence / tindak lanjut |
 | --- | --- | --- |
-| Framer sebagai platform prototyping utama | Arah diusulkan | Buat prototype minimum dan uji kemampuan MCP |
+| Framer sebagai platform prototyping utama | Dipilih | Buat prototype minimum dan uji kemampuan MCP |
 | GitHub untuk dokumentasi | Dipakai | Simpan versi, audit dan catatan keputusan |
 | Figma sebagai pendukung bila diperlukan | Arah diusulkan | Sesuaikan kebutuhan design system dan handoff |
 | Conversational discovery | Hipotesis | Bandingkan dengan finder |
@@ -114,5 +118,5 @@ Menggunakan AI dan tools berbasis MCP untuk mempercepat siklus dari assessment, 
 - [Assessment walkthrough](fleetsight-assessment-walkthrough.md)
 - [Audit dan findings](fleetsight-audit.md)
 - [Define, ideation dan flow](fleetsight-define-ideation.md)
-- [Rencana revamp](fleetsight-revamp-plan.md) — rencana sebelumnya masih mencantumkan Figma/Vercel; dokumen ini menjelaskan usulan Framer yang lebih baru.
+- [Rencana revamp](fleetsight-revamp-plan.md) — rencana utama Framer dan validasi.
 - [Draft deck case study](fleetsight-case-study-draft.md)
