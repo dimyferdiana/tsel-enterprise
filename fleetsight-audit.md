@@ -98,3 +98,21 @@ Hero menjelaskan pengelolaan armada dengan data real-time dan menyediakan CTA pr
 - [ ] Uji validation/error, fokus, keyboard, screen reader, touch target, widget dan performance.
 - [ ] Verifikasi sumber angka, eligibility <20 kendaraan dan field minimum dengan stakeholder.
 - [ ] Uji dengan calon pengguna, ukur baseline, lead quality dan dampak sebelum menyimpulkan hasil.
+
+## Audit lanjutan discovery dan konsultasi — 22 Desember 2026
+
+**Metode:** walkthrough heuristik satu evaluator pada Chrome; desktop dan emulasi mobile 390 × 844. Tidak ada data pribadi yang diisi, CAPTCHA atau form dikirim. Observasi dicatat dari struktur halaman dan interaksi; screenshot khusus untuk audit lanjutan ini belum diambil.
+
+### H05 — Pencarian kebutuhan vs nama produk
+
+Pada homepage desktop, tab Cari menampilkan FleetSight sebagai rekomendasi/populer dalam sesi yang diamati. Pencarian **“pantau armada”** menampilkan 0 produk dan 1 berita; pada hasil kosong situs menyarankan keyword fleetSight. Mengklik saran **“fleetSight”** menghasilkan 1 produk, FleetSight. Ini berlaku untuk dua query yang diuji pada sesi tersebut, bukan seluruh sinonim. **Hipotesis:** visitor yang belum tahu nama produk mungkin tidak menemukan solusi melalui kata-katanya sendiri. **Usulan:** uji synonym mapping, guided discovery dan fallback yang menyarankan solusi terkait.
+
+### H06 — CTA global dan konteks produk
+
+Dari halaman FleetSight desktop, klik CTA global/header “Konsultasi Sekarang” menuju form umum /enterprise/form/konsultasi-sekarang. Field pilihan produk masih pada placeholder dan menampilkan kategori seperti Internet of Things; konteks FleetSight tidak terlihat dipilih. Form memiliki delapan field bertanda wajib, termasuk kategori produk dan pertanyaan. CTA produk yang diperiksa sebelumnya membuka modal FleetSight. **Batas:** routing backend belum diverifikasi. **Usulan:** bawa konteks yang dapat diedit ke setiap jalur dan konfirmasi kebutuhan data dengan sales.
+
+### H07 — Filter mobile berhasil menemukan FleetSight
+
+Pada 390 × 844, buka “Temukan solusi tepat bisnis Anda”, pilih Transportasi dan Logistik dan Efisiensi & Produktivitas Aset, biarkan skala default lalu tekan Pilih. Hasil menunjukkan empat produk dengan FleetSight pertama; klik FleetSight membuka halaman produk. Skenario ini berhasil, meski kemudahan pengguna belum diukur. **Usulan:** pertahankan akses langsung dan uji apakah kategori/hasil mudah dipahami.
+
+**Masih terbuka:** pengujian error form, keyboard/screen reader, perangkat fisik, performance, lebih banyak query dan konfirmasi eligibility/klaim dengan stakeholder.
