@@ -93,8 +93,9 @@ Hero menjelaskan pengelolaan armada dengan data real-time dan menyediakan CTA pr
 - [x] Audit jalur finder homepage desktop menuju FleetSight dan screenshot bernomor.
 - [x] Dokumentasikan manfaat, fitur, FAQ dan modal CTA bawah.
 - [x] Periksa hero dan modal mobile tanpa submit.
-- [ ] Uji pencarian berdasarkan nama/kebutuhan, discovery mobile, pembanding FleetSense dan jalur katalog.
-- [ ] Bandingkan CTA header/global dan CTA produk, verifikasi form umum.
+- [x] Uji satu query kebutuhan, satu saran nama produk, dan jalur filter mobile (H05/H07).
+- [ ] Uji lebih banyak query, pembanding FleetSense dan jalur katalog.
+- [x] Bandingkan CTA header/global dan CTA produk serta field form umum (H06); routing backend belum diverifikasi.
 - [ ] Uji validation/error, fokus, keyboard, screen reader, touch target, widget dan performance.
 - [ ] Verifikasi sumber angka, eligibility <20 kendaraan dan field minimum dengan stakeholder.
 - [ ] Uji dengan calon pengguna, ukur baseline, lead quality dan dampak sebelum menyimpulkan hasil.
