@@ -11,9 +11,9 @@ Fleet/Operations Manager perusahaan transportasi/logistik (primary) ingin meliha
 
 ## Problem statement
 
-Calon pelanggan yang belum mengenal FleetSight dapat menemukan produk melalui kombinasi industri dan kebutuhan (walkthrough 01–05). Namun kejelasan relevansi rekomendasi, konteks klaim, akses navigasi mobile dan effort formulir berpotensi menjadi hambatan saat bergerak dari evaluasi menuju konsultasi. Belum diketahui tingkat atau dampaknya bagi pengguna sebenarnya.
+Calon pengelola armada yang belum mengenal FleetSight perlu menghubungkan industrinya dengan solusi relevan, menilai bukti produk dan menyampaikan kebutuhan saat konsultasi. Mode discovery, konteks klaim dan kesinambungan form berpotensi menambah usaha. Tingkat dampak belum diukur.
 
-**How might we:** Bagaimana membantu pengelola armada mendapatkan rekomendasi yang masuk akal, percaya pada informasi produk dan berkonsultasi dengan usaha yang wajar tanpa menurunkan kualitas lead?
+**How might we:** Bagaimana membantu calon pelanggan menjelajahi solusi berdasarkan industri, menilai relevansi FleetSight, dan memulai konsultasi dengan konteks yang jelas?
 
 ## Journey saat ini (as-is)
 
@@ -48,6 +48,8 @@ flowchart TD
 
 ## Prioritas masalah dan traceability
 
+P0 berarti perlu terwakili dalam prototype. Urutan fokus desain adalah discovery, evaluation, lalu consultation. Awareness dan aksesibilitas dasar tetap tercakup. P1 mencakup audit aksesibilitas yang lebih menyeluruh.
+
 | ID | Temuan | Evidence | Prioritas prototype | HMW / proposal |
 | --- | --- | --- | --- | --- |
 | H01 | Rute finder berhasil tetapi istilah kategori umum dan label pilihan terpotong | 02–05 | P0 | Jelaskan pilihan dan alasan rekomendasi |
@@ -66,8 +68,8 @@ flowchart TD
 
 | Ide | Hipotesis | Validasi |
 | --- | --- | --- |
-| Guided discovery | Jalur kebutuhan lebih mudah untuk visitor awam | Task tanpa menyebut FleetSight; success dan time |
-| Conversational inquiry (opsional) | Pertanyaan singkat dapat memperjelas intent | Bandingkan dengan filter; sediakan skip & katalog |
+| Eksplorasi industri | Industri membantu visitor baru menemukan kebutuhan dan solusi relevan | Task tanpa menyebut FleetSight; success dan waktu |
+| Pencarian natural | Bahasa kebutuhan membantu menemukan solusi tanpa tahu nama produk | Bandingkan query kebutuhan dan nama produk |
 | Digital sales brochure | Urutan cerita meningkatkan pemahaman | Recall manfaat/cara kerja, kebutuhan stakeholder |
 | Lead form kontekstual | Input minimum menurunkan effort | Completion, kualitas kontak dan fit |
 | Returning visitor | Preferensi terkontrol membantu kontinuitas | First visit, consent, reset dan fallback |
@@ -77,8 +79,8 @@ flowchart TD
 ```mermaid
 flowchart TD
  A["Homepage atau direct entry"] --> B{"Intent visitor"}
- B -->|Sudah tahu produk| C["Cari / katalog / FleetSight"]
- B -->|Punya masalah bisnis| D["Pilih kebutuhan, industri opsional"]
+ B -->|Tahu produk atau kebutuhan| C["Cari bahasa natural / katalog / FleetSight"]
+ B -->|Ingin eksplorasi industri| D["Jelajahi industri lalu pilih kebutuhan"]
  B -->|Ingin diskusi| H["Konsultasi umum"]
  D --> E["Rekomendasi dan alasan relevansi"]
  E --> C
@@ -87,7 +89,8 @@ flowchart TD
  C --> G
  G --> I{"Validasi dan consent"}
  H --> I
- I -->|Perlu koreksi| G
+ I -->|Perlu koreksi| R["Kembali ke form asal"]
+ R --> I
  I -->|Valid| J["Submit: simulasi prototype"]
  J --> K{"Berhasil?"}
  K -->|Gagal| L["Retry, pertahankan input"]
@@ -118,13 +121,13 @@ flowchart TD
  K --> L
 ```
 
-## Konsep prioritas prototype Framer
+## Design brief eksplorasi visual
 
-Bangun alur awal melalui Framer dan MCP pada fidelity yang cukup untuk menguji hipotesis; lanjutkan refinement setelah feedback. Figma dapat dipakai bila diperlukan. Lihat [workflow dan rencana validasi](fleetsight-ai-assisted-framer-workflow.md).
+Tiga konsep menggunakan konten, struktur dan flow yang sama untuk homepage Enterprise dan halaman FleetSight, pada desktop dan mobile. Homepage mencakup value, industri, kebutuhan, rekomendasi, bukti dan CTA. FleetSight mencakup outcome, bukti, cara kerja, manfaat, FAQ dan konsultasi. Pencarian natural, katalog dan direct entry tetap tersedia. Eksplorasi mencakup tipografi, komposisi, warna, imagery, ritme scroll dan interaksi dengan mempertimbangkan identitas Telkomsel. Pilihan konsep dinilai berdasarkan kejelasan discovery dan produk, kemudahan konsultasi, aksesibilitas, mobile, karakter visual dan kelayakan implementasi.
 
 ## Konsep prioritas wireframe
 
-1. Homepage default: value, intent, finder, hasil dan konsultasi umum.
+1. Homepage default: value, pilihan industri, kebutuhan, hasil dan konsultasi umum; pencarian natural dan katalog tersedia.
 2. Hasil: FleetSight dengan alasan relevansi; kartu lain, perbandingan, reset filter.
 3. Product brochure: problem armada → visual tracking/sensor → outcome → detail kemampuan → bukti/FAQ → CTA. Gunakan data ilustratif yang ditandai.
 4. Form simulasi dengan service states dan konteks yang terlihat.
