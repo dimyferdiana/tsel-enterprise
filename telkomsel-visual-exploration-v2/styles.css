@@ -423,18 +423,18 @@ section {
   box-shadow:0 0 0 4px #e71b3540;
 }
 
-body[data-page=intank] {
+body[data-page=fleetsight] {
   --image:url('assets/industry.jpg');
 }
 
-body[data-page=intank] .hero-image {
+body[data-page=fleetsight] .hero-image {
   background-size:auto 102%;
   background-position:right 51%;
   background-repeat:no-repeat;
   background-color:#292828;
 }
 
-body[data-page=intank] .hero-image::after {
+body[data-page=fleetsight] .hero-image::after {
   background:linear-gradient(90deg,#161819 0%,#161819e8 27%,#1618195c 52%,transparent 70%),linear-gradient(0deg,#1618199e,transparent 25%);
 }
 
@@ -919,7 +919,7 @@ body[data-page=home] .scene-panel[data-scene='2'] .scene-picture {
   filter:none;
 }
 
-body[data-page=intank] .scene-panel[data-scene='1'] {
+body[data-page=fleetsight] .scene-panel[data-scene='1'] {
   --scene-img:url('assets/industry.jpg');
 }
 
@@ -1291,7 +1291,7 @@ body[data-theme=engineering] .hero-image::after {
   background:linear-gradient(0deg,#151a1577,transparent 30%);
 }
 
-body[data-theme=engineering][data-page=intank] .hero-image {
+body[data-theme=engineering][data-page=fleetsight] .hero-image {
   background-size:contain;
   background-position:center;
   background-color:#292925;
@@ -1541,7 +1541,7 @@ body[data-theme=editorial] .hero-image {
   border-radius:0;
 }
 
-body[data-theme=editorial][data-page=intank] .hero-image {
+body[data-theme=editorial][data-page=fleetsight] .hero-image {
   background-image:url('assets/industry.jpg');
   background-size:cover;
   background-position:center;
@@ -2146,19 +2146,19 @@ body[data-theme=editorial] .contact .eyebrow>span {
   .hero-image {
     background-position:62%;
   }
-  body[data-page=intank] .hero-image {
+  body[data-page=fleetsight] .hero-image {
     background-size:auto 68%;
     background-position:center bottom 55px;
     background-color:#171b1b;
   }
-  body[data-page=intank] .hero-image::after {
+  body[data-page=fleetsight] .hero-image::after {
     background:linear-gradient(180deg,#171b1b 16%,#171b1b70 56%,#171b1b15 80%,#171b1b 100%);
   }
-  body[data-page=intank] .hero-copy {
+  body[data-page=fleetsight] .hero-copy {
     padding-top:40px;
     padding-bottom:300px;
   }
-  body[data-page=intank] .scroll-link {
+  body[data-page=fleetsight] .scroll-link {
     display:none;
   }
   .section-pad {
@@ -2267,7 +2267,7 @@ body[data-theme=editorial] .contact .eyebrow>span {
   body[data-theme=engineering] .site-header {
     height:65px;
   }
-  body[data-theme=engineering] .hero-copy,body[data-theme=editorial] .hero-copy,body[data-theme=engineering][data-page=intank] .hero-copy,body[data-theme=editorial][data-page=intank] .hero-copy {
+  body[data-theme=engineering] .hero-copy,body[data-theme=editorial] .hero-copy,body[data-theme=engineering][data-page=fleetsight] .hero-copy,body[data-theme=editorial][data-page=fleetsight] .hero-copy {
     padding:40px 0 25px;
   }
   body[data-theme=engineering] .hero h1,body[data-theme=editorial] .hero h1 {
@@ -2281,17 +2281,17 @@ body[data-theme=editorial] .contact .eyebrow>span {
   body[data-theme=engineering] .hero-index {
     font-size:8px;
   }
-  body[data-theme=engineering] .hero-image,body[data-theme=engineering][data-page=intank] .hero-image {
+  body[data-theme=engineering] .hero-image,body[data-theme=engineering][data-page=fleetsight] .hero-image {
     aspect-ratio:4/3;
     background-size:cover;
     background-position:center;
   }
-  body[data-theme=editorial] .hero-image,body[data-theme=editorial][data-page=intank] .hero-image {
+  body[data-theme=editorial] .hero-image,body[data-theme=editorial][data-page=fleetsight] .hero-image {
     aspect-ratio:4/3;
     background-size:cover;
     background-position:center;
   }
-  body[data-theme=engineering][data-page=intank] .hero-image::after,body[data-theme=editorial][data-page=intank] .hero-image::after {
+  body[data-theme=engineering][data-page=fleetsight] .hero-image::after,body[data-theme=editorial][data-page=fleetsight] .hero-image::after {
     background:linear-gradient(0deg,#0003,transparent 25%);
   }
   body[data-theme=engineering] .need h3,body[data-theme=engineering] .need strong,body[data-theme=editorial] .need h3,body[data-theme=editorial] .need strong {
